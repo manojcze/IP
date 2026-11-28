@@ -1,0 +1,395 @@
+{
+  "datum": "2026-11-28",
+  "zkusebni": false,
+  "hlavni_temata": [
+    {
+      "zprava": 1
+    },
+    {
+      "zprava": 2
+    },
+    {
+      "zprava": 3
+    },
+    {
+      "zprava": 4
+    }
+  ],
+  "zpravy": [
+    {
+      "id": 1,
+      "sekce": [
+        "ochranne-znamky"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Ochranné známky"
+        ],
+        "jurisdikce": [
+          "EU"
+        ],
+        "soubeh": []
+      },
+      "nadpis": "Tribunál: Stylizované „oO“ nemění rozlišovací způsobilost slovní známky AIZOON, užívání se počítá",
+      "fakta": [
+        "Tribunál EU",
+        "věc T-849/25, Excursus v EUIPO – Bigfinite (AIZOON), ECLI:EU:T:2026:784",
+        "rozsudek z 25. 11. 2026"
+      ],
+      "odstavce": [
+        "Italská společnost Excursus vlastní slovní známku EU AIZOON zapsanou mimo jiné pro služby ve třídách 35 a 42. Společnost Bigfinite navrhla její zrušení pro neužívání (čl. 58 odst. 1 písm. a) nařízení (EU) 2017/1001). Excursus známku užívala v podobě, v níž jsou písmena „OO“ nahrazena dvěma propletenými modrými kroužky různé velikosti. Odvolací senát známku zrušil: nesprávně ji považoval za obrazovou a dovodil, že veřejnost čte užívané označení jako „aiz“, symbol nekonečna a „n“, takže jde o užívání v podobě měnící rozlišovací způsobilost; zbytek užívání podle něj byl jen užíváním obchodní firmy.",
+        "Tribunál rozhodnutí zrušil. Známka je slovní, a konkrétní grafické ztvárnění slovní známky zpravidla její rozlišovací způsobilost nemění (čl. 18 odst. 1 písm. a) nařízení). Stylizované kroužky zůstávají čitelné jako písmena „o“, nepřipomínají symbol nekonečna a jsou méně rozlišující než slovní prvek; délka, struktura i písmena slova zůstávají stejné. Odvolací senát proto neměl vyřadit faktury, webové stránky a příspěvky na sociálních sítích, které označení v této podobě zachycovaly.",
+        "Tribunál také připomněl, že u služeb je nutné posuzovat důkazy o užívání souhrnně, protože služby nemají hmotnou podobu, na které by známka byla. Užívání označení jako obchodní firmy nevylučuje užívání jako známky, pokud označení zároveň slouží k označení služeb. Věc se vrací EUIPO."
+      ],
+      "dopad": {
+        "body": [
+          "moderní grafické ztvárnění slovní známky zpravidla neohrozí důkaz užívání",
+          "u služeb dokládat užívání souborem dokladů (faktury, nabídky, prezentace, smlouvy)",
+          "shoda známky s obchodní firmou užívání jako známky nevylučuje"
+        ]
+      },
+      "podklad": "Vychází z plného textu rozsudku (anglické znění na EUR-Lex).",
+      "zdroj": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0849",
+        "nazev": "EUR-Lex"
+      }
+    },
+    {
+      "id": 2,
+      "sekce": [
+        "ochranne-znamky"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Ochranné známky"
+        ],
+        "jurisdikce": [
+          "EU"
+        ],
+        "soubeh": []
+      },
+      "nadpis": "Tribunál: Členové kapely Kombi nejednali ve zlé víře, když si zapsali známku kombii",
+      "fakta": [
+        "Tribunál EU",
+        "věc T-840/25, Łosowski v EUIPO – Skawiński a Tkaczyk (kombii), ECLI:EU:T:2026:788",
+        "rozsudek z 25. 11. 2026"
+      ],
+      "odstavce": [
+        "Polská hudební skupina Kombi ukončila činnost v roce 1992. Dva její bývalí členové od roku 2003 vystupovali jako kombii a v roce 2011 si přihlásili slovní známku EU kombii pro zboží a služby ve třídách 9, 16, 35 a 41. Sławomir Łosowski, podle svých tvrzení vedoucí osobnost původní kapely, navrhl v roce 2022 prohlášení známky za neplatnou pro zlou víru; tvrdil, že je výlučným vlastníkem názvu Kombi a že si bývalí členové chtěli přisvojit jeho pověst. Zrušovací oddělení i odvolací senát návrh zamítly.",
+        "Tribunál žalobu zamítl. Vzhledem k datu přihlášky použil nařízení (ES) č. 207/2009 (čl. 52 odst. 1 písm. b)). Potvrdil, že kapela Kombi v roce 1992 skutečně ukončila činnost; pozdější aktivity navrhovatele ho prezentovaly jen jako bývalého člena. Podle polské judikatury patří právo k názvu kapely v zásadě všem členům, výjimkou je kapela založená a řízená jednou osobou; výlučné právo navrhovatel neprokázal.",
+        "Podobnost názvů Kombi a kombii sama o sobě zlou víru nezakládá. Přihláška měla obchodní logiku, chránit označení, pod nímž přihlašovatelé osm let vystupovali a získali určitou pověst, a nešlo o pokus vyloučit navrhovatele z užívání."
+      ],
+      "dopad": {
+        "body": [
+          "spory o názvy kapel: rozhoduje, kdo měl k názvu právo a jaká byla obchodní logika přihlášky",
+          "dlouhodobé vlastní užívání podobného označení svědčí proti zlé víře",
+          "výlučné právo jednoho člena k názvu kapely je nutné prokázat podle národního práva"
+        ]
+      },
+      "podklad": "Vychází z plného textu rozsudku (anglické znění na EUR-Lex).",
+      "zdroj": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0840",
+        "nazev": "EUR-Lex"
+      }
+    },
+    {
+      "id": 3,
+      "sekce": [
+        "ochranne-znamky"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Ochranné známky"
+        ],
+        "jurisdikce": [
+          "EU"
+        ],
+        "soubeh": []
+      },
+      "nadpis": "Tribunál: Cyklistické oblečení je totožné s oděvy, KROSS neprošla kvůli starší CROSS TEXTILES",
+      "fakta": [
+        "Tribunál EU",
+        "věc T-837/25, Kross v EUIPO – Sik Makas Giyim (KROSS), ECLI:EU:T:2026:787",
+        "rozsudek z 25. 11. 2026"
+      ],
+      "odstavce": [
+        "Polský výrobce jízdních kol Kross přihlásil obrazovou známku EU KROSS s motivem dvojité šipky, nakonec jen pro cyklistické oblečení, pokrývky hlavy a obuv (třída 25). Turecká oděvní společnost podala námitky na základě mezinárodního zápisu obrazové známky CROSS TEXTILES pro oděvy, obuv a pokrývky hlavy. Námitkové oddělení i odvolací senát shledaly pravděpodobnost záměny (čl. 8 odst. 1 písm. b) nařízení (EU) 2017/1001).",
+        "Tribunál žalobu zamítl. Cyklistické oblečení spadá do obecné kategorie oděvů starší známky, a je s nimi proto totožné; nerozhodují technické vlastnosti ani to, že přihlašovatel je na trhu jízdních kol lídrem, protože se porovnává seznam zboží. Tvrzení, že cyklistické oblečení kupují jen profesionálové ve specializovaných obchodech, přihlašovatel nedoložil; jde o běžné spotřební zboží a veřejnost má průměrnou pozornost.",
+        "Ve starší známce dominuje velké červené slovo „cross“, zatímco „textiles“ je menší a popisné. V přihlášce dominuje slovo „kross“, dvojitá šipka je jednoduchá a malá. Pravděpodobnost záměny proto Tribunál potvrdil."
+      ],
+      "dopad": {
+        "body": [
+          "specializované varianty zboží (cyklistické, sportovní) spadají do obecných kategorií starších známek",
+          "postavení přihlašovatele na trhu ani skutečné užívání se při porovnání zboží nezohledňují",
+          "tvrzení o úzké cílové skupině je nutné doložit důkazy"
+        ]
+      },
+      "podklad": "Vychází z plného textu rozsudku (anglické znění na EUR-Lex).",
+      "zdroj": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0837",
+        "nazev": "EUR-Lex"
+      }
+    },
+    {
+      "id": 4,
+      "sekce": [
+        "patenty-a-uzitne-vzory"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Patenty"
+        ],
+        "jurisdikce": [
+          "EU (UPC)"
+        ],
+        "soubeh": []
+      },
+      "nadpis": "UPC Düsseldorf: SEB nesmí prodávat výrobník ledové tříště Freezi, SharkNinja získala předběžné opatření",
+      "fakta": [
+        "Jednotný patentový soud, místní oddělení Düsseldorf",
+        "UPC_CFI_2862/2026, SharkNinja v Groupe SEB (EP 4 588 355)",
+        "zpráva JUVE Patent z 23. 11. 2026; datum usnesení článek neuvádí"
+      ],
+      "odstavce": [
+        "SharkNinja (přístroj SLUSHi) podala návrh na předběžné opatření 7. 8. 2026, dva dny po zveřejnění udělení patentu EP 4 588 355 na výrobník ledových nápojů s odnímatelnou nádobou připojovanou pákovým mechanismem. Návrh směřoval proti společnostem francouzské Groupe SEB (značky Moulinex, Tefal), které prodávají přístroj Freezi.",
+        "Místní oddělení v Düsseldorfu zakázalo uvádět Freezi na trh ve státech, kde má patent jednotný účinek, a nařídilo odevzdání a stažení výrobků i poskytnutí informací. Rozhodl výklad pojmu „páka“: soud odmítl požadavek SEB na určitý poměr ramen; stačí, že rameno síly je delší než rameno břemene (u otočného knoflíku Freezi 31,5 mm proti 23 mm). Námitky nedostatku novosti a vynálezecké činnosti zamítl; běžná odborná znalost sama nečiní z výběru jedné z několika vážně zvažovaných možností rutinní krok.",
+        "Při vážení zájmů soud zdůraznil blížící se Black Friday a Vánoce a přímou konkurenci obou přístrojů; to, že Freezi byl na trhu už několik měsíců před udělením patentu, nevytvořilo zavedený stav. Návrh proti mateřské SEB S.A. zamítl: samotné vlastnictví dceřiných společností ani odkazy na „Groupe SEB“ na webech nestačí. Proti usnesení lze podat odvolání do 15 dnů."
+      ],
+      "dopad": {
+        "body": [
+          "předběžné opatření u UPC lze získat ihned po udělení patentu",
+          "sezónní prodeje mohou při vážení zájmů výrazně pomoci navrhovateli",
+          "mateřskou společnost je nutné spojit s porušováním konkrétními skutečnostmi"
+        ]
+      },
+      "podklad": "Vychází ze zprávy JUVE Patent (Konstanze Richter, 23. 11. 2026). Samotné usnesení jsem nečetl; web UPC nebyl dostupný.",
+      "zdroj": {
+        "url": "https://www.juve-patent.com/cases/seb-misses-out-on-holiday-business-as-upc-grants-sharkninja-pi-against-freezi/",
+        "nazev": "JUVE Patent"
+      }
+    }
+  ],
+  "na_radar": [
+    {
+      "sekce": [
+        "ochranne-znamky"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Ochranné známky"
+        ],
+        "jurisdikce": [
+          "Německo"
+        ],
+        "soubeh": []
+      },
+      "odkaz": {
+        "url": "https://ipkitten.blogspot.com/2026/11/ritter-sport-prevails-in-dispute-over.html",
+        "text": "OLG Stuttgart: Téměř čtvercový obal ovesných tyčinek porušuje prostorovou známku Ritter Sport"
+      },
+      "text": "Vrchní zemský soud ve Stuttgartu vyhověl Ritter Sport proti výrobci ovesných tyčinek „MONNEMer QUADRAT“.",
+      "detail": {
+        "fakta": [
+          "Vrchní zemský soud ve Stuttgartu (OLG)",
+          "sp. zn. 2 U 3/26",
+          "komentář IPKat z 25. 11. 2026; datum rozhodnutí komentář neuvádí"
+        ],
+        "zdroj": {
+          "url": "https://ipkitten.blogspot.com/2026/11/ritter-sport-prevails-in-dispute-over.html",
+          "nazev": "IPKat"
+        },
+        "odstavce": [
+          "Ritter Sport vlastní německou prostorovou známku č. 39869970 pro čokoládové tyčinky: čtvercový obal se stlačenými bočními chlopněmi, zapsaný v roce 2001 na základě získané rozlišovací způsobilosti. Žalovaný prodával ovesné tyčinky v obalu s poměrem stran zhruba 6:7 a s podobnými chlopněmi. Zemský soud ve Stuttgartu porušení neshledal.",
+          "Odvolací soud žalobě vyhověl. Čokoládové a ovesné tyčinky jsou podobné v průměrné míře (sladké svačiny, stejné regály, zaměnitelné), menšinu spotřebitelů striktně odmítajících cukr nepovažoval za rozhodující. Obaly jsou podobné nadprůměrně; téměř čtvercový tvar a chlopně evokují Ritter Sport a spotřebitel si drobné rozdíly nepamatuje. Grafika obalu ani název „QUADRAT“ (čtverec) záměnu nevyloučily, slovo „čtverec“ podobnost naopak posílilo.",
+          "Známka má díky dlouholetému intenzivnímu užívání a sloganu zdůrazňujícímu čtvercový tvar vysokou rozlišovací způsobilost; nesnížily ji ani čtvercové obaly výrobků Knoppers či Hanuta."
+        ],
+        "dopad": {
+          "body": [
+            "tvarové známky obalů lze účinně vymáhat i proti jinému druhu sladkostí",
+            "grafika a název na obalu nemusí odstranit záměnu tvaru",
+            "dlouhodobá reklama na tvar posiluje rozlišovací způsobilost"
+          ]
+        },
+        "podklad": "Vychází z komentáře IPKat (Marcel Pemsel, 25. 11. 2026). Samotné rozhodnutí jsem nečetl."
+      }
+    },
+    {
+      "sekce": [
+        "prumyslove-vzory"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Průmyslové vzory"
+        ],
+        "jurisdikce": [
+          "Nizozemsko"
+        ],
+        "soubeh": []
+      },
+      "odkaz": {
+        "url": "https://ipkitten.blogspot.com/2026/11/guest-post-dutch-court-prohibits-eu.html",
+        "text": "Soud v Haagu: BYD nesmí v EU uvést SUV Ti7, předběžně porušuje průmyslový vzor Land Roveru Defender"
+      },
+      "text": "Okresní soud v Haagu vydal 20. 11. 2026 předběžný zákaz s účinkem pro celou EU na základě průmyslových vzorů EU.",
+      "detail": {
+        "fakta": [
+          "Okresní soud v Haagu (Rechtbank Den Haag)",
+          "Jaguar Land Rover v BYD",
+          "rozhodnutí z 20. 11. 2026, hostující příspěvek IPKat z 27. 11. 2026"
+        ],
+        "zdroj": {
+          "url": "https://ipkitten.blogspot.com/2026/11/guest-post-dutch-court-prohibits-eu.html",
+          "nazev": "IPKat"
+        },
+        "odstavce": [
+          "Jaguar Land Rover vlastní zapsané průmyslové vzory EU na model Land Rover Defender (L663). Čínský výrobce BYD představil v září 2025 v Číně SUV Ti7, ohlásil ho pro Spojené království a naznačil i uvedení v EU. Povolení k zajištění důkazů v nizozemské kanceláři BYD na návrh bez slyšení protistrany soud po námitce BYD zrušil.",
+          "V řízení o předběžném opatření soud přijal pravomoc vůči žalovaným z EU a průmyslovým vzorům EU, nikoli vůči BYD UK a britským vzorům. Defender se podle soudu od předchozího stavu (Ford Flex, Jeep Wrangler, Mercedes třídy G) odlišuje celkovým dojmem; Ti7 sdílí blokovou siluetu se zaoblenými rohy, výrazná ramena, průběžnou linii oken se čtvercovým panelem a rozměry, rozdíly v masce či kapotě celkový dojem nemění.",
+          "Zákaz s účinkem pro celou EU soud považoval za přiměřený, i když Ti7 v EU zatím prodáván není, protože BYD odmítl potvrdit, že ho v Evropě neuvede."
+        ],
+        "dopad": {
+          "body": [
+            "vzory EU umožňují celounijní zákaz už před uvedením výrobku na trh",
+            "odmítnutí závazku zdržet se uvedení na trh zakládá hrozbu porušení",
+            "britská práva nelze automaticky připojit k řízení o vzorech EU"
+          ]
+        },
+        "podklad": "Vychází z hostujícího příspěvku IPKat (Jan Jacobi a Ewout van Waasbergen, 27. 11. 2026). Samotné rozhodnutí jsem nečetl."
+      }
+    },
+    {
+      "sekce": [
+        "ostatni",
+        "ochranne-znamky"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Ochranné známky"
+        ],
+        "jurisdikce": [
+          "Itálie"
+        ],
+        "soubeh": [
+          "Souběh se soutěžním právem"
+        ]
+      },
+      "odkaz": {
+        "url": "https://ipkitten.blogspot.com/2026/11/guest-post-price-of-protecting-brand.html",
+        "text": "TAR Lazio: Zákaz prodeje přes tržiště a určování cen u Morellato porušily čl. 101 SFEU, pokuta snížena o pětinu"
+      },
+      "text": "Správní soud potvrdil porušení soutěžního práva, ale pokutu 25,9 milionu eur snížil kvůli argumentům o ochraně značky.",
+      "detail": {
+        "fakta": [
+          "Regionální správní soud pro Lazio (TAR Lazio)",
+          "rozsudek č. 17844/2026, Morellato v AGCM",
+          "rozsudek z 11. 11. 2026, hostující příspěvek IPKat z 22. 11. 2026"
+        ],
+        "zdroj": {
+          "url": "https://ipkitten.blogspot.com/2026/11/guest-post-price-of-protecting-brand.html",
+          "nazev": "IPKat"
+        },
+        "odstavce": [
+          "Italský výrobce šperků a hodinek Morellato distribuuje zboží přes selektivní síť a autorizovaným prodejcům zakazoval prodej přes tržiště jako Amazon a eBay, sám na nich však prodával. Italský soutěžní úřad (AGCM) mu 17. 3. 2026 uložil pokutu přibližně 25,9 milionu eur za porušení čl. 101 SFEU: zákaz tržišť a určování přeprodejních cen (omezování slev, jejich sledování softwarem a sankce vůči prodejcům).",
+          "Soud porušení potvrdil: Morellato neprokázal prosoutěžní cíle omezení a odvetná opatření sloužila k vynucování cen. Pokutu však snížil o 20 %, protože úřad dostatečně nezvážil argumenty o ochraně ochranné známky a boji proti padělkům (podle Morellato tvořily padělky 20 až 30 % nabídky na tržištích). Souběh se soutěžním právem spočívá v tom, že ochrana značky byla uplatněna jako ospravedlnění omezení distribuce.",
+          "Rozsudek je prvostupňový, odvolání ke Státní radě je možné."
+        ],
+        "dopad": {
+          "body": [
+            "ochrana značky a boj proti padělkům samy neospravedlní zákaz tržišť spojený s určováním cen",
+            "argumenty o padělcích mohou snížit pokutu, pokud je úřad nezváží",
+            "u selektivní distribuce dokládat konkrétní kvalitativní důvody omezení"
+          ]
+        },
+        "podklad": "Vychází z hostujícího příspěvku IPKat (Anna Maria Stein, Alessandro Greco a Giuseppe Rizzo, 22. 11. 2026). Samotný rozsudek jsem nečetl."
+      }
+    }
+  ],
+  "klicova_rozhodnuti": [
+    {
+      "vydani": "2026-11-07",
+      "zprava": 2,
+      "organ": "Tribunál",
+      "nazev": "BMV v BMW (T-468/25)",
+      "popis": "dobré jméno známky chrání i u monitorů baterií"
+    },
+    {
+      "vydani": "2026-11-21",
+      "zprava": 1,
+      "organ": "Tribunál",
+      "nazev": "SOLID 225 a 226 (T-499/25)",
+      "popis": "zlá víra i po pár dnech užívání označení konkurentem"
+    },
+    {
+      "vydani": "2026-11-21",
+      "zprava": 2,
+      "organ": "UPC Milán",
+      "nazev": "Ericsson v AsusTek",
+      "popis": "námitka FRAND podle čl. 102 SFEU vyloučila zákaz"
+    },
+    {
+      "vydani": "2026-11-14",
+      "zprava": 1,
+      "organ": "EUIPO",
+      "nazev": "Truth Social (R 2260/2025-4)",
+      "popis": "zlá víra při zápisu označení před spuštěním služby"
+    },
+    {
+      "vydani": "2026-11-14",
+      "zprava": 2,
+      "organ": "Pařížský odvolací soud",
+      "nazev": "Meta v APIG a DVP",
+      "popis": "práva vydavatelů tisku a zneužití dominance"
+    },
+    {
+      "vydani": "2026-11-07",
+      "zprava": 3,
+      "organ": "Tribunál",
+      "nazev": "Waterdrop (T-541/25)",
+      "popis": "opakované přihlášení známky jako zlá víra"
+    },
+    {
+      "vydani": "2026-11-28",
+      "zprava": 1,
+      "organ": "Tribunál",
+      "nazev": "AIZOON (T-849/25)",
+      "popis": "stylizace slovní známky neruší důkaz užívání"
+    },
+    {
+      "vydani": "2026-10-31",
+      "zprava": 1,
+      "organ": "Tribunál",
+      "nazev": "Vacu Activ (T-650/25)",
+      "popis": "blokační přihláška známky je zlá víra"
+    },
+    {
+      "vydani": "2026-11-28",
+      "zprava": 2,
+      "organ": "Tribunál",
+      "nazev": "kombii (T-840/25)",
+      "popis": "známka bývalých členů kapely bez zlé víry"
+    },
+    {
+      "vydani": "2026-11-21",
+      "zprava": 4,
+      "organ": "SDEU",
+      "nazev": "Austro-Mechana (C-579/24)",
+      "popis": "licence platformy podle čl. 17 DSM kryje i rozmnožování"
+    }
+  ],
+  "paticka": {
+    "zkontrolovane": [
+      "IPKat: příspěvky z 21. až 28. 11. 2026 (seznam z kanálu blogu, u relevantních plný text).",
+      "EUR-Lex: rozsudky Tribunálu ve věcech ochranných známek z 25. 11. 2026 (plné texty); vyhledávání dostupné přes prohlížeč.",
+      "Soudní dvůr EU, tiskové zprávy č. 171–174/2026: žádná se netýká duševního vlastnictví.",
+      "ÚPV, aktuality: v tomto týdnu žádná novinka.",
+      "JUVE Patent: zprávy o řízeních před UPC, britskými a německými soudy z 19. až 25. 11. 2026."
+    ],
+    "nedostupne": [
+      "EUIPO (euipo.europa.eu) a web UPC: nedostupné; zprávy o UPC vycházejí z JUVE Patent.",
+      "World Trademark Review, Managing IP: za paywallem."
+    ],
+    "vyklad": [
+      "Vydání pokrývá období od 21. do 28. 11. 2026. V tomto týdnu Soudní dvůr EU ani ÚPV nezveřejnily nic k duševnímu vlastnictví, hlavní zprávy proto tvoří rozsudky Tribunálu ve věcech ochranných známek a rozhodnutí UPC.",
+      "Významná rozhodnutí národních soudů (Německo, Nizozemsko, Itálie) jsou mezi položkami Ve zkratce s celým shrnutím. Štítek souběhu je uveden jen tam, kde souběh existuje."
+    ]
+  }
+}
