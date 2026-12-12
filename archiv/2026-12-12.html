@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="cs" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Týden v IP</title>
+<meta name="description" content="SDEU: Pomocnou látku z registrace léčiva nelze v řízení o DOO překvalifikovat na účinnou (Halozyme v ÚPV); Tribunál: Zápis označení, které výzkumný ústav dlouho užíval, byl zlou vírou (PROPOSEPT)">
+<meta name="robots" content="noindex, nofollow">
+<script>
+try { var t = localStorage.getItem("ipnovinky-rezim"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+<script>
+(function () {
+  var k = "ipnovinky-pristup", t = "9f3fbf13";
+  try { if (localStorage.getItem(k) === t || sessionStorage.getItem(k) === t) document.documentElement.classList.add("ok"); } catch (e) {}
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: hlavička a navigace sekcí, vlevo obsah (karty seskupené podle sekcí), vpravo seznam všech vydání */
+:root {
+  --bg: #f6f6f4;
+  --surface: #ffffff;
+  --ink: #161616;
+  --muted: #5e5e5e;
+  --line: #dddddd;
+  --navy: #1b3a6b;
+  --accent: #1d4f91;
+  --accent-soft: #e7eef8;
+  --title: #1b3a6b;
+  --tm: #161616;
+  --tm-soft: #ececea;
+  --ip: #6a4fa3;
+  --ip-soft: #ece7f6;
+  --comp: #b8500a;
+  --comp-soft: #fde9d9;
+  --pv: #0d7a70;
+  --pv-soft: #dcf2ef;
+  --pat: #2e7d32;
+  --pat-soft: #e1f1e2;
+  --old-soft: #ececea;
+  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121212; --surface: #1b1b1b; --ink: #ececec; --muted: #a2a2a2; --line: #333333; --navy: #15294a;
+    --accent: #8fb3ea; --accent-soft: #1d2b44; --title: #9dbcf0;
+    --tm: #ececec; --tm-soft: #2a2a2a; --ip: #b39ae6; --ip-soft: #2c2447; --comp: #f19a5b; --comp-soft: #4a2a12;
+    --pv: #5cc8bc; --pv-soft: #143a37; --pat: #82c886; --pat-soft: #1c3a1f; --old-soft: #2a2a2a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121212; --surface: #1b1b1b; --ink: #ececec; --muted: #a2a2a2; --line: #333333; --navy: #15294a;
+  --accent: #8fb3ea; --accent-soft: #1d2b44; --title: #9dbcf0;
+  --tm: #ececec; --tm-soft: #2a2a2a; --ip: #b39ae6; --ip-soft: #2c2447; --comp: #f19a5b; --comp-soft: #4a2a12;
+  --pv: #5cc8bc; --pv-soft: #143a37; --pat: #82c886; --pat-soft: #1c3a1f; --old-soft: #2a2a2a;
+  color-scheme: dark;
+}
+.s-nekala-soutez { --sc: var(--ink); --sc-soft: var(--tm-soft); }
+.s-ochranne-znamky { --sc: var(--ink); --sc-soft: var(--tm-soft); }
+.s-prumyslove-vzory { --sc: var(--ink); --sc-soft: var(--tm-soft); }
+.s-patenty-a-uzitne-vzory { --sc: var(--ink); --sc-soft: var(--tm-soft); }
+.s-ostatni { --sc: var(--ink); --sc-soft: var(--tm-soft); }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.6; }
+a:focus-visible { outline: 2px solid var(--tm); outline-offset: 2px; border-radius: 2px; }
+.inner { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+
+header.top { background: var(--navy); color: #f3f6fb; padding: 26px 0 22px; }
+header.top .inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px 20px; }
+.head-main { min-width: 0; }
+.theme-toggle { flex: none; display: inline-flex; align-items: center; gap: 8px; margin-top: 2px; padding: 6px 4px; background: none; border: 0; color: #d3dcea; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.theme-toggle:hover { color: #fff; }
+.theme-toggle:focus-visible { outline: 2px solid #d3dcea; outline-offset: 2px; border-radius: 4px; }
+.tt-track { position: relative; width: 36px; height: 20px; border-radius: 999px; background: rgba(255, 255, 255, .18); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .35); transition: background .15s ease; }
+.tt-thumb { position: absolute; top: 3px; left: 3px; width: 14px; height: 14px; border-radius: 50%; background: #fff; transition: transform .15s ease; }
+.theme-toggle[data-dark="true"] .tt-track { background: #5f83bf; }
+.theme-toggle[data-dark="true"] .tt-thumb { transform: translateX(16px); }
+@media (max-width: 480px) { .tt-label { display: none; } }
+.brand { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #b8c6de; font-weight: 600; }
+header.top h1 a { color: inherit; text-decoration: none; }
+header.top h1 a:hover { text-decoration: none; }
+header.top h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(28px, 6vw, 38px); line-height: 1.15; margin: 6px 0 10px; text-wrap: balance; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: #d3dcea; }
+.meta-row strong { color: #fff; font-weight: 600; }
+.ai-note { background: var(--navy); color: #aebcd4; font-size: 12px; line-height: 1.4; border-bottom: 1px solid rgba(255, 255, 255, .08); }
+.ai-note .inner { padding-top: 6px; padding-bottom: 6px; }
+.ai-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; }
+.ai-note .logout { margin-left: auto; color: inherit; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.ai-note .logout:hover, .ai-note .logout:focus-visible { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+
+.issue-head { margin: 0 0 16px; }
+.issue-date { font-family: var(--font-display); font-weight: 600; font-size: clamp(24px, 4.6vw, 30px); line-height: 1.2; margin: 0; text-wrap: balance; }
+.issue-meta { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+.issue-meta span + span::before { content: "·"; margin: 0 8px; }
+
+nav.sections { background: var(--surface); border-bottom: 1px solid var(--line); }
+nav.sections .inner { display: flex; align-items: center; gap: 4px 16px; }
+nav.sections ul { flex: 1 1 auto; min-width: 0; list-style: none; margin: 0; padding: 0; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+.search { position: relative; flex: 0 0 auto; display: flex; align-items: center; }
+.search input { width: 200px; font: inherit; font-size: 14.5px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 2px; padding: 7px 36px 7px 14px; }
+.search input::placeholder { color: var(--muted); }
+.search input:focus { outline: 2px solid var(--tm); outline-offset: 1px; }
+.search button { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border: 0; border-radius: 50%; background: none; color: var(--muted); cursor: pointer; display: grid; place-items: center; }
+.search button:hover { color: var(--ink); }
+.search button:focus-visible { outline: 2px solid var(--tm); }
+@media (max-width: 1239px) {
+  nav.sections .inner { flex-wrap: wrap; }
+  nav.sections ul { flex-basis: 100%; }
+  .search { flex: 1 1 100%; padding-bottom: 10px; }
+  .search input { width: 100%; }
+}
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.search-big input { width: 100%; font: inherit; font-size: 18px; color: var(--ink); background: var(--surface); border: 1px solid var(--muted); border-radius: 3px; padding: 12px 16px; }
+.search-big input:focus { outline: 2px solid var(--tm); outline-offset: 1px; }
+.search-info { margin: 10px 0 16px; font-size: 14px; color: var(--muted); }
+.hits { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.hit { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 14px 18px; }
+.hit-meta { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.hit-meta a { color: inherit; }
+.hit-t { display: inline; font-family: var(--font-display); font-weight: 600; font-size: 19px; line-height: 1.3; color: var(--title); text-decoration: none; }
+.hit-t:hover { text-decoration: underline; }
+.hit-x { margin: 6px 0 8px; font-size: 15px; max-width: 78ch; }
+.hit-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.hits mark { background: var(--comp-soft); color: inherit; border-radius: 3px; padding: 0 2px; }
+nav.sections ul::-webkit-scrollbar { display: none; }
+nav.sections li:first-child a { padding-left: 0; }
+nav.sections a { display: block; padding: 13px 12px 10px; font-weight: 600; font-size: 15px; color: var(--muted); text-decoration: none; border-bottom: 3px solid transparent; white-space: nowrap; }
+nav.sections a:hover { color: var(--ink); }
+nav.sections a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--sc, var(--ink)); }
+nav.sections li.li-arch { margin-left: auto; padding-left: 8px; }
+nav.sections a.nl-arch { margin: 7px 0; padding: 6px 14px; border: 0; border-radius: 2px; background: var(--tm-soft); color: var(--tm); }
+nav.sections a.nl-arch:hover { color: var(--tm); box-shadow: inset 0 0 0 1.5px var(--tm); }
+nav.sections a.nl-arch[aria-current="page"] { background: var(--tm); color: var(--surface); }
+
+.layout { max-width: 1180px; margin: 0 auto; padding: 22px 16px 56px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+.content { min-width: 0; max-width: 760px; }
+@media (min-width: 980px) {
+  .layout.has-side { grid-template-columns: minmax(0, 1fr) 290px; gap: 40px; }
+  /* Pravý sloupec se posouvá spolu se stránkou (bez vlastního posuvníku). */
+}
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 16px 18px 14px; }
+.panel + .panel { margin-top: 16px; }
+.panel h2 { font-family: var(--font-body); font-size: 12.5px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
+.kr { list-style: none; margin: 6px 0 0; padding: 0; counter-reset: kr; }
+.kr li { counter-increment: kr; display: grid; grid-template-columns: 20px minmax(0, 1fr); padding: 8px 0; border-top: 1px solid var(--line); font-size: 14.5px; line-height: 1.4; }
+.kr li:first-child { border-top: 0; padding-top: 2px; }
+.kr li::before { content: counter(kr) "."; color: var(--muted); font-size: 13px; font-weight: 600; padding-top: 1px; font-variant-numeric: tabular-nums; }
+.kr a { color: var(--ink); text-decoration: none; }
+.kr .kr-o { font-weight: 600; }
+.kr .kr-n { font-weight: 600; color: var(--title); }
+.kr .kr-p { color: var(--muted); }
+.kr a:hover .kr-n, .kr a:focus-visible .kr-n { text-decoration: underline; text-underline-offset: 2px; }
+.issues .month { font-size: 13px; font-weight: 600; color: var(--muted); margin: 14px 0 4px; }
+.issues h2 + .month { margin-top: 4px; }
+.issues ol { list-style: none; margin: 0; padding: 0; }
+.issues ol a { display: block; padding: 7px 10px; margin: 0 -10px; border-radius: 2px; text-decoration: none; color: var(--ink); }
+.issues ol a:hover { background: var(--bg); }
+.issues ol a[aria-current="page"] { background: var(--tm-soft); color: var(--tm); }
+.issues .d { display: block; font-weight: 600; font-variant-numeric: tabular-nums; }
+.issues .m { display: block; font-size: 13px; color: var(--muted); }
+.issues .arch-link { margin: 10px 0 0; padding-top: 10px; border-top: 1px solid var(--line); font-size: 14px; }
+.issues .arch-link a { color: var(--tm); font-weight: 600; text-decoration: none; }
+.legend .lg-h { font-size: 13px; font-weight: 600; color: var(--muted); margin: 12px 0 6px; }
+.legend h2 + .lg-h { margin-top: 4px; }
+.legend .lg-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.legend .pill { white-space: normal; line-height: 1.3; padding: 4px 10px; }
+
+.trial { margin: 0 0 18px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 3px; background: var(--surface); font-size: 14px; color: var(--muted); }
+.trial strong { color: var(--ink); }
+.lead { margin: 0 0 8px; color: var(--muted); }
+.empty { padding: 22px 20px; background: var(--surface); border: 1px dashed var(--line); border-radius: 3px; color: var(--muted); }
+
+.summary { margin: 0; padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; }
+.summary h2, .section-title { font-family: var(--font-display); font-size: 19px; margin: 0 0 8px; font-weight: 600; }
+.summary ul { margin: 0; padding: 0; list-style: none; }
+.summary li { padding: 9px 0; border-top: 1px solid var(--line); }
+.summary li:first-child { border-top: 0; padding-top: 2px; }
+.summary li:last-child { padding-bottom: 0; }
+.summary a { font-family: var(--font-display); font-weight: 600; font-size: 18px; line-height: 1.35; color: var(--title); text-decoration: none; text-wrap: balance; }
+.summary a:hover, .summary a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 980px) {
+  .summary a { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-wrap: nowrap; }
+}
+
+.pill { display: inline-block; font-size: 12px; font-weight: 600; line-height: 1; padding: 5px 8px; letter-spacing: .01em; border-radius: 2px; white-space: nowrap; }
+.pill.tm { background: var(--tm-soft); color: var(--tm); }
+.pill.ip { background: var(--ip-soft); color: var(--ip); }
+.pill.comp-yes { background: transparent; color: var(--comp); box-shadow: inset 0 0 0 1px var(--comp); }
+.pill.juris { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--muted); font-weight: 500; }
+.pill.old { background: var(--old-soft); color: var(--muted); }
+.pill.typ { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1px var(--line); font-weight: 500; }
+a.pill { text-decoration: none; }
+a.pill:hover, a.pill:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
+
+.sec { margin-top: 30px; }
+.sec-h { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; font-family: var(--font-display); font-size: 24px; line-height: 1.2; font-weight: 600; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--sc); }
+.sec-h .n { font-family: var(--font-body); font-size: 13px; font-weight: 600; line-height: 1; color: var(--sc); background: var(--sc-soft); border-radius: 2px; padding: 5px 9px; }
+.sec-h .all { margin-left: auto; font-family: var(--font-body); font-size: 14px; font-weight: 600; color: var(--sc); text-decoration: none; }
+.sec-h .all:hover { text-decoration: underline; }
+
+.cards { display: flex; flex-direction: column; gap: 18px; }
+.card { position: relative; scroll-margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 20px 22px 18px; }
+.card .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.card h3 { font-family: var(--font-display); font-weight: 600; font-size: 21px; line-height: 1.3; margin: 0 0 6px; text-wrap: balance; color: var(--title); }
+.card .facts { font-size: 13.5px; color: var(--muted); margin: 0 0 12px; }
+.card .facts span + span::before { content: "·"; margin: 0 8px; font-weight: 400; }
+.facts .org { font-weight: 600; color: var(--ink); }
+.card p { margin: 0 0 10px; max-width: 78ch; }
+.card .why { margin: 12px 0 0; padding: 10px 12px; background: var(--bg); border-radius: 2px; font-size: 14.5px; }
+.card .why b { font-weight: 600; }
+.why ul { margin: 4px 0 0; padding-left: 18px; }
+.why li { margin: 2px 0; }
+.why li::marker { color: var(--muted); }
+.card .basis { font-size: 13px; color: var(--muted); margin-top: 10px; }
+.card .src-line { margin: -4px 0 14px; }
+.card-foot { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin-top: 12px; }
+.card .src, .more .src { font-weight: 600; font-size: 14.5px; color: var(--tm); text-decoration: none; border-bottom: 1.5px solid currentColor; padding-bottom: 1px; }
+.card .src:hover, .card .src:focus-visible, .more .src:hover, .more .src:focus-visible { background: var(--tm-soft); }
+.card .also { font-size: 13.5px; color: var(--muted); }
+.card a.also, .card .also a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+.card a.also:hover, .card .also a:hover { color: var(--ink); }
+
+.radar { margin-top: 32px; scroll-margin-top: 16px; }
+.radar ul { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.radar li { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 12px 14px; font-size: 15px; }
+.radar li .l1 { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
+.radar li > a.rl { color: var(--title); font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; }
+.radar li .note { color: var(--muted); font-size: 13.5px; margin-top: 4px; }
+.radar li .note a { color: inherit; }
+.radar.compact { margin-top: 18px; }
+.more { margin-top: 8px; }
+.more summary { cursor: pointer; font-size: 14px; font-weight: 600; color: var(--muted); width: fit-content; }
+.more summary:hover { color: var(--ink); }
+.more summary:focus-visible { outline: 2px solid var(--tm); outline-offset: 2px; border-radius: 2px; }
+.more-body { margin-top: 10px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.more-body p { margin: 0 0 10px; max-width: 78ch; }
+.more-body .facts { font-size: 13.5px; color: var(--muted); }
+.more-body .facts span + span::before { content: "·"; margin: 0 8px; font-weight: 400; }
+.more-body .src-line { margin: -4px 0 12px; }
+.more-body .why { padding: 10px 12px; background: var(--bg); border-radius: 2px; font-size: 14.5px; }
+.more-body .why b { font-weight: 600; }
+.more-body .basis { font-size: 13px; color: var(--muted); margin-bottom: 0; }
+.radar.compact .section-title { font-size: 17px; }
+
+.grp + .grp { margin-top: 34px; }
+.grp-h { font-family: var(--font-display); font-size: 20px; font-weight: 600; margin: 22px 0 12px; }
+.grp-h a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.grp-h a:hover { border-bottom-color: currentColor; }
+
+.arch { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.arch > li { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 16px 20px; }
+.arch h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-family: var(--font-display); font-size: 21px; font-weight: 600; margin: 0; }
+.arch h2 a { color: var(--ink); text-decoration: none; }
+.arch h2 a:hover { color: var(--tm); }
+.arch .m { margin: 2px 0 8px; font-size: 14px; color: var(--muted); }
+.arch ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; font-size: 15px; }
+.arch ul a { color: var(--title); text-decoration: none; border-bottom: 1px solid var(--line); }
+.arch ul a:hover { color: var(--tm); border-bottom-color: var(--tm); }
+
+footer.foot { margin-top: 34px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+footer.foot h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 6px; color: var(--ink); font-family: var(--font-body); font-weight: 600; }
+footer.foot ul { margin: 0 0 12px; padding-left: 18px; }
+footer.foot p { margin: 0 0 8px; }
+footer.foot a { color: var(--ink); }
+.site-foot { border-top: 1px solid var(--line); background: var(--surface); font-size: 14px; color: var(--muted); }
+.site-foot .inner { padding-top: 18px; padding-bottom: 22px; }
+
+@media (max-width: 480px) {
+  .card { padding: 16px 16px 14px; }
+  .card h3 { font-size: 19px; }
+  .sec-h { font-size: 21px; }
+  .sec-h .all { margin-left: 0; width: 100%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .card .src { transition: background .15s ease; }
+}
+html:not(.ok) body > :not(.gate) { display: none !important; }
+html.ok .gate { display: none; }
+.gate { min-height: 100vh; display: grid; grid-template-rows: 1fr auto 1fr; justify-items: center; padding: 24px 16px; }
+.gate-box { grid-row: 2; width: 100%; max-width: 380px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--navy); border-radius: 4px; padding: 24px 24px 22px; }
+.gate .gate-msg { margin: 0 0 14px; font-size: 18px; font-weight: 600; color: var(--ink); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.gate-row { display: flex; gap: 8px; }
+.gate input { flex: 1; min-width: 0; font: inherit; font-size: 16px; color: var(--ink); background: var(--surface); border: 1px solid var(--muted); border-radius: 3px; padding: 10px 12px; }
+.gate input:focus-visible, .gate button:focus-visible { outline: 2px solid var(--tm); outline-offset: 2px; }
+.gate button { font: inherit; font-weight: 600; font-size: 16px; color: #fff; background: var(--navy); border: 0; border-radius: 3px; padding: 10px 18px; cursor: pointer; }
+.gate button:hover { background: var(--accent); }
+.gate .gate-err { margin: 12px 0 0; color: var(--comp); font-weight: 600; font-size: 14px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .gate button { background: var(--accent); color: var(--bg); } }
+:root[data-theme="dark"] .gate button { background: var(--accent); color: var(--bg); }
+</style>
+</head>
+<body>
+<div class="gate">
+  <form class="gate-box" id="gate-form" autocomplete="off">
+    <p class="gate-msg">Obsah je přístupný jen s heslem.</p>
+    <label class="sr" for="gate-pw">Heslo</label>
+    <div class="gate-row">
+      <input id="gate-pw" name="heslo" type="password" required autofocus>
+      <button type="submit">Vstoupit</button>
+    </div>
+    <p class="gate-err" id="gate-err" role="alert" hidden>Nesprávné heslo, zkuste to znovu.</p>
+    <noscript><p class="gate-err">Pro zobrazení stránky je potřeba povolit JavaScript.</p></noscript>
+  </form>
+</div>
+<script>
+(function () {
+  var k = "ipnovinky-pristup", t = "9f3fbf13";
+  function h(s) {
+    var x = 0x811c9dc5, b = new TextEncoder().encode("ipnovinky:" + s);
+    for (var i = 0; i < b.length; i++) { x ^= b[i]; x = Math.imul(x, 0x01000193) >>> 0; }
+    return ("0000000" + x.toString(16)).slice(-8);
+  }
+  var f = document.getElementById("gate-form"), pw = document.getElementById("gate-pw"), err = document.getElementById("gate-err");
+  // Odhlásit: smaže uložený přístup a vrátí na úvodní stránku s přihlášením.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("#odhlasit") : null;
+    if (!a) return;
+    e.preventDefault();
+    try { localStorage.removeItem(k); } catch (e1) {}
+    try { sessionStorage.removeItem(k); } catch (e2) {}
+    location.replace(a.href);
+  });
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (h(pw.value) !== t) { err.hidden = false; pw.select(); return; }
+    try { localStorage.setItem(k, t); } catch (e1) { try { sessionStorage.setItem(k, t); } catch (e2) {} }
+    document.documentElement.classList.add("ok");
+    if (window.prizpusobTitulky) window.prizpusobTitulky();
+    var a = location.hash && document.getElementById(location.hash.slice(1));
+    if (a) a.scrollIntoView({ behavior: "instant", block: "start" }); else window.scrollTo({ top: 0, behavior: "instant" });
+  });
+})();
+</script>
+
+<div class="ai-note">
+  <div class="inner ai-row"><span role="note">AI automatizovaný výstup pro osobní potřebu. Zákaz šíření a užívání pro jiné než edukativní účely. Nenahrazuje originální zdroje 🤓</span><a class="logout" id="odhlasit" href=".././">Odhlásit</a></div>
+</div>
+
+<header class="top">
+  <div class="inner">
+    <div class="head-main">
+      <div class="brand">Nové vydání vždy v sobotu ráno</div>
+      <h1><a href=".././">Týden v IP</a></h1>
+    </div>
+    <button class="theme-toggle" id="theme-toggle" type="button" data-dark="false" aria-label="Tmavý režim">
+      <span class="tt-track" aria-hidden="true"><span class="tt-thumb"></span></span>
+      <span class="tt-label">Tmavý režim</span>
+    </button>
+  </div>
+</header>
+
+<nav class="sections" aria-label="Sekce">
+  <div class="inner">
+    <ul>
+      <li><a class="nl" href=".././">Aktuální vydání</a></li>
+      <li><a class="nl s-nekala-soutez" href="../sekce/nekala-soutez.html">Nekalá soutěž</a></li>
+      <li><a class="nl s-ochranne-znamky" href="../sekce/ochranne-znamky.html">Ochranné známky</a></li>
+      <li><a class="nl s-prumyslove-vzory" href="../sekce/prumyslove-vzory.html">Průmyslové vzory</a></li>
+      <li><a class="nl s-patenty-a-uzitne-vzory" href="../sekce/patenty-a-uzitne-vzory.html">Patenty a užitné vzory</a></li>
+      <li><a class="nl s-ostatni" href="../sekce/ostatni.html">Ostatní</a></li>
+      <li class="li-arch"><a class="nl nl-arch" href="../archiv/">Předchozí vydání</a></li>
+    </ul>
+    <form class="search" role="search" action="../hledani.html" method="get">
+      <label class="sr" for="q-nav">Hledat ve zprávách</label>
+      <input id="q-nav" name="q" type="search" placeholder="Hledat ve zprávách…" autocomplete="off">
+      <button type="submit" aria-label="Hledat"><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12.7 12.7 17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    </form>
+  </div>
+</nav>
+
+<div class="layout has-side">
+<main class="content">
+  <div class="issue-head">
+    <h2 class="issue-date">Sobota 12. prosince 2026</h2>
+    <p class="issue-meta"><span>3 hlavní zprávy · 3 ve zkratce</span></p>
+  </div>
+
+  <section class="summary" aria-labelledby="sum-h">
+    <h2 id="sum-h">Hlavní zprávy</h2>
+    <ul>
+      <li><a href="#zprava-1">SDEU: Pomocnou látku z registrace léčiva nelze v řízení o DOO překvalifikovat na účinnou (Halozyme v ÚPV)</a></li>
+      <li><a href="#zprava-2">Tribunál: Zápis označení, které výzkumný ústav dlouho užíval, byl zlou vírou (PROPOSEPT)</a></li>
+      <li><a href="#zprava-3">Tribunál: Hry pro kasina kupují profesionálové, Novomatic se známkami HOT proti EGT neuspěl</a></li>
+    </ul>
+  </section>
+<script>
+(function () {
+  var MAX = 18, MIN = 11, mq = window.matchMedia("(min-width: 980px)");
+  function set(as, v) { for (var i = 0; i < as.length; i++) as[i].style.fontSize = v; }
+  function vejde(as) {
+    for (var i = 0; i < as.length; i++) {
+      var r = document.createRange();
+      r.selectNodeContents(as[i]);
+      if (r.getBoundingClientRect().width > as[i].clientWidth) return false;
+    }
+    return true;
+  }
+  function fit() {
+    var as = document.querySelectorAll(".summary a");
+    if (!as.length) return;
+    if (!mq.matches) { set(as, ""); return; }
+    if (!as[0].clientWidth) return;
+    // Písmo má optickou velikost (šířka písmen se s velikostí mění nelineárně), proto půlení intervalu.
+    set(as, MAX + "px");
+    if (vejde(as)) return;
+    var lo = MIN, hi = MAX;
+    for (var k = 0; k < 8; k++) {
+      var mid = (lo + hi) / 2;
+      set(as, mid + "px");
+      if (vejde(as)) lo = mid; else hi = mid;
+    }
+    set(as, Math.floor(lo * 10) / 10 + "px");
+  }
+  window.prizpusobTitulky = fit;
+  fit();
+  if (document.fonts) {
+    document.fonts.ready.then(fit);
+    if (document.fonts.load) document.fonts.load('600 18px "Source Serif 4"', "Aa ěščřžýáíéůú „“").then(fit, fit);
+    if (document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", fit);
+  }
+  var t;
+  window.addEventListener("resize", function () { clearTimeout(t); t = setTimeout(fit, 80); });
+})();
+</script>
+
+  <section class="sec s-ochranne-znamky" id="sekce-ochranne-znamky" aria-labelledby="h-ochranne-znamky">
+    <h2 class="sec-h" id="h-ochranne-znamky">Ochranné známky<span class="n">2</span>
+      <a class="all" href="../sekce/ochranne-znamky.html">Celá sekce →</a></h2>
+    <div class="cards">
+    <article class="card s-ochranne-znamky" id="zprava-2">
+      <div class="tags"><a class="pill tm" href="../sekce/ochranne-znamky.html">Ochranné známky</a><a class="pill juris" href="../stitky/eu.html">EU</a></div>
+      <h3>Tribunál: Zápis označení, které výzkumný ústav dlouho užíval, byl zlou vírou (PROPOSEPT)</h3>
+      <p class="facts"><span class="org">Tribunál EU, sedmý senát</span><span>věc T-872/25, Fiterman Pharma v EUIPO – Institutul de Cercetare-Dezvoltare pentru Apicultură (PROPOSEPT), ECLI:EU:T:2026:840</span><span>rozsudek z 9. 12. 2026</span></p>
+      <p class="src-line"><a class="src" href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0872">Zdroj: EUR-Lex →</a></p>
+      <p>Rumunská společnost Fiterman Pharma si v roce 2009 přihlásila slovní známku EU PROPOSEPT (třídy 5, 35 a 42). Rumunský výzkumný ústav pro včelařství označení užíval pro výrobky své apiterapeutické výroby od roku 1993 a v roce 2023 navrhl prohlášení známky za neplatnou pro zlou víru (čl. 51 odst. 1 písm. b) nařízení (ES) č. 40/94). Zrušovací oddělení i odvolací senát mu vyhověly; národní soudy už předtím zneplatnily pro zlou víru i národní známku přihlašovatele se stejným označením.</p>
+      <p>Tribunál žalobu zamítl. Národní rozhodnutí mezi stejnými stranami o totožné známce jsou objektivní okolností, k níž lze přihlédnout. Vědomost o cizím užívání lze presumovat z jeho dlouhého trvání a obecné známosti v daném odvětví; není nutné prokázat, kdy došlo k prvnímu přímému kontaktu stran. Rešerše by navíc odhalily dvě dřívější přihlášky ústavu. Ke zlé víře není nutné, aby navrhovatel měl starší zapsané právo.</p>
+      <p>Tribunál přitom kriticky hodnotil důkazní hodnotu prohlášení vyhotoveného samotným ústavem po letech; ve spojení s dalšími doklady však dlouhodobé užívání potvrdilo. Rozhodující byly totožnost označení, částečná totožnost zboží, vědomost přihlašovatele a jeho nepoctivý úmysl.</p>
+      <div class="why"><b>Praktický dopad:</b><ul><li>dlouhodobé užívání neregistrovaného označení může stačit ke zneplatnění cizí známky pro zlou víru</li><li>národní rozsudky o zlé víře mezi stejnými stranami mají v řízení u EUIPO váhu</li><li>dokládat užívání primárními doklady, ne jen dodatečnými prohlášeními</li></ul></div>
+      <p class="basis">Vychází z plného textu rozsudku (anglické znění na EUR-Lex).</p>
+    </article>
+
+    <article class="card s-ochranne-znamky" id="zprava-3">
+      <div class="tags"><a class="pill tm" href="../sekce/ochranne-znamky.html">Ochranné známky</a><a class="pill juris" href="../stitky/eu.html">EU</a></div>
+      <h3>Tribunál: Hry pro kasina kupují profesionálové, Novomatic se známkami HOT proti EGT neuspěl</h3>
+      <p class="facts"><span class="org">Tribunál EU, sedmý senát</span><span>věc T-665/25, Novomatic v EUIPO – Euro Games Technology (EXTREMELY HOT), ECLI:EU:T:2026:835, a souběžné věci T-666/25 až T-669/25</span><span>rozsudky z 9. 12. 2026</span></p>
+      <p class="src-line"><a class="src" href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0665">Zdroj: EUR-Lex →</a></p>
+      <p>Společnost Novomatic navrhla prohlášení neplatnosti účinků mezinárodních zápisů obrazových známek společnosti Euro Games Technology (EXTREMELY HOT, SUPREME HOT, ULTIMATE HOT, 20 SUPER HOT, 100 SUPER HOT) na základě svých starších slovních známek EU Xtra Hot, ULTRA HOT a SIZZLING HOT pro software a herní zařízení (třídy 9 a 28). Zrušovací oddělení návrhu u známky EXTREMELY HOT z velké části vyhovělo, odvolací senát však pravděpodobnost záměny vyloučil.</p>
+      <p>Tribunál žalobu ve věci T-665/25 zamítl. Zboží starších známek je určeno profesionálům z kasin a heren, kteří software kupují k instalaci do herních automatů; hráči hry nevnímají jako software a ochrana starších známek se na samotné hry nevztahuje. Relevantní veřejnost proto tvoří jen profesionálové s vysokou úrovní pozornosti, i když jde o zboží, které by jinak mohlo být běžným spotřebním zbožím.</p>
+      <p>Shoda spočívala jen ve slabých prvcích („xtr“, „hot“); spojení SIZZLING HOT je pro anglicky mluvící veřejnost velmi slabě rozlišující. Profesionálové se zaměří spíše na celkovou podobu označení. Ve stejný den Tribunál rozhodl i čtyři souběžné věci, v nichž odvolací senát rovněž pravděpodobnost záměny vyloučil.</p>
+      <div class="why"><b>Praktický dopad:</b><ul><li>u zboží pro profesionální odběratele počítat s vyšší pozorností a menší ochranou slabých prvků</li><li>slovo „hot“ u herních automatů samo zaměnitelnost nezaloží</li><li>rodina známek se společným slabým prvkem nemusí zajistit širší ochranu</li></ul></div>
+      <p class="basis">Vychází z plného textu rozsudku ve věci T-665/25 (anglické znění na EUR-Lex); u souběžných věcí T-666/25 až T-669/25 jsem četl jen údaje ve výsledcích vyhledávání EUR-Lex.</p>
+    </article>
+    </div>
+  </section>
+
+  <section class="sec s-patenty-a-uzitne-vzory" id="sekce-patenty-a-uzitne-vzory" aria-labelledby="h-patenty-a-uzitne-vzory">
+    <h2 class="sec-h" id="h-patenty-a-uzitne-vzory">Patenty a užitné vzory<span class="n">1</span>
+      <a class="all" href="../sekce/patenty-a-uzitne-vzory.html">Celá sekce →</a></h2>
+    <div class="cards">
+    <article class="card s-patenty-a-uzitne-vzory" id="zprava-1">
+      <div class="tags"><a class="pill tm" href="../sekce/patenty-a-uzitne-vzory.html">Patenty</a><a class="pill juris" href="../stitky/cr.html">ČR</a><a class="pill juris" href="../stitky/eu.html">EU</a></div>
+      <h3>SDEU: Pomocnou látku z registrace léčiva nelze v řízení o DOO překvalifikovat na účinnou (Halozyme v ÚPV)</h3>
+      <p class="facts"><span class="org">Soudní dvůr EU, druhý senát</span><span>věc C-456/24, Halozyme proti Úřadu průmyslového vlastnictví</span><span>rozsudek z 10. 12. 2026</span></p>
+      <p class="src-line"><a class="src" href="https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0456">Zdroj: EUR-Lex →</a></p>
+      <p>Americká společnost Halozyme požádala ÚPV o dodatkové ochranné osvědčení (DOO, SPC) pro kombinaci trastuzumabu a rekombinantní lidské hyaluronidázy (rHuPH20), tedy složek podkožní formy léku Herceptin SC, na základě patentu EP 2 163 643. V rozhodnutí o registraci z roku 2013 je trastuzumab uveden jako účinná látka a rHuPH20 jako nová pomocná látka. Halozyme tvrdila, že rHuPH20 má vlastní léčebný účinek (usnadňuje vstřebání trastuzumabu). ÚPV i Městský soud v Praze žádost zamítly a Nejvyšší správní soud položil SDEU předběžné otázky. Souběžné žádosti v jiných státech dopadly různě (podle JUVE Patent vyhověly mj. Belgie, Itálie, Polsko, zamítly Francie, Nizozemsko, Švédsko).</p>
+      <p>Soudní dvůr ve shodě se stanoviskem generálního advokáta Emilioua rozhodl, že podle čl. 1 písm. b) nařízení (ES) č. 469/2009 nelze látku označenou v rozhodnutí o registraci jako „pomocná látka“ v řízení o DOO kvalifikovat jako „účinnou látku“. Patentové úřady jsou vázány klasifikací přijatou při registraci léčiva; DOO má kompenzovat zdržení způsobená posuzováním nových účinných látek, nikoli pomocných. Rozsudek Forsgren (C-631/13) se podle soudu týkal situace, kdy látka nebyla v registraci jasně zařazena.</p>
+      <p>K čl. 3 písm. a) nařízení soud zopakoval dvoustupňový test z rozsudku Teva (C-119/22 a C-149/22): kombinace dvou účinných látek je chráněna základním patentem, jen pokud jsou obě látky společně předmětem zveřejněného vynálezu a odborník je k datu podání nebo priority dokáže konkrétně identifikovat.</p>
+      <div class="why"><b>Praktický dopad:</b><ul><li>pro DOO rozhoduje, jak je látka označena v rozhodnutí o registraci</li><li>sjednocení rozdílné praxe národních úřadů v EU, pro ÚPV potvrzení dosavadního postupu</li><li>u kombinací posoudit už při registraci, zda má být látka vedena jako účinná</li></ul></div>
+      <p class="basis">Vychází z výroku rozsudku (české znění na EUR-Lex) a zprávy JUVE Patent (Konstanze Richter, 11. 12. 2026). Odůvodnění rozsudku v plném znění jsem nečetl.</p>
+    </article>
+    </div>
+  </section>
+
+  <section class="radar" id="na-radar" aria-labelledby="radar-h">
+    <h2 class="section-title" id="radar-h">Ve zkratce</h2>
+    <ul>
+      <li id="radar-1">
+        <div class="l1"><a class="pill tm" href="../sekce/ochranne-znamky.html">Ochranné známky</a><a class="pill juris" href="../stitky/nemecko.html">Německo</a></div>
+        <a class="rl" href="https://ipkitten.blogspot.com/2026/12/neuschwansteiner-invalidly-ever-after.html">BGH: Známka „Neuschwansteiner“ pro nápoje není zeměpisným údajem, ale chybí jí rozlišovací způsobilost</a>: Spolkový soudní dvůr potvrdil neplatnost německé známky z roku 2005 pro kávu, čaj, piva a nealkoholické nápoje.
+        
+        <details class="more"><summary>Celé shrnutí</summary><div class="more-body"><p class="facts"><span class="org">Spolkový soudní dvůr (BGH)</span><span>sp. zn. I ZB 10/26</span><span>komentář IPKat z 10. 12. 2026; datum rozhodnutí komentář neuvádí</span></p><p class="src-line"><a class="src" href="https://ipkitten.blogspot.com/2026/12/neuschwansteiner-invalidly-ever-after.html">Zdroj: IPKat →</a></p><p>Slovní známka „Neuschwansteiner“ byla v Německu zapsána v roce 2005 pro kávu, čaj, piva a nealkoholické nápoje. Na návrh třetí osoby ji Německý úřad pro patenty a známky prohlásil za neplatnou jako zeměpisný údaj a Spolkový patentový soud to potvrdil. Majitel se odvolával na to, že soudy EU uznaly unijní známku NEUSCHWANSTEIN.</p><p>BGH neplatnost potvrdil, ale z jiného důvodu. Název zámku sice veřejnost vnímá jako označení místa, nápoje však z areálu zámku nepocházejí a ani se to nedá očekávat. Pouhá subjektivní „aura“ zámku nepředstavuje vlastnost zboží spojenou s místem (jako řemeslo, tradice či klima), takže známka zeměpisný původ nápojů nepopisuje (test Chiemsee).</p><p>Známce však chybí rozlišovací způsobilost: podle rozhodnutí KÖLNER DOM veřejnost označení chápe jen jako odkaz na architektonickou památku, ne jako údaj o obchodním původu, i kdyby bylo umístěno na etiketě či víčku.</p><div class="why"><b>Praktický dopad:</b><ul><li>názvy památek a turistických cílů se jako známky pro běžné zboží zapisují obtížně</li><li>rozdíl oproti unijní známce NEUSCHWANSTEIN ukazuje, že národní a unijní posouzení se mohou lišit</li><li>k zeměpisným výrazům srov. novou společnou praxi CP18 (Týden v IP 21. 11. 2026)</li></ul></div><p class="basis">Vychází z komentáře IPKat (Marcel Pemsel, 10. 12. 2026). Samotné rozhodnutí jsem nečetl.</p></div></details>
+      </li>
+      <li id="radar-2">
+        <div class="l1"><a class="pill tm" href="../stitky/autorske-pravo.html">Autorské právo</a><a class="pill tm" href="../stitky/umela-inteligence.html">Umělá inteligence</a><a class="pill juris" href="../stitky/spojene-kralovstvi.html">Spojené království</a></div>
+        <a class="rl" href="https://ipkitten.blogspot.com/2026/12/stability-ai-v-getty-images-sparkly.html">Court of Appeal: Model AI Stability není „porušující rozmnoženinou“, Getty Images neuspěla (IPKat, 11. 12. 2026)</a>: Odvolací soud ([2026] EWCA Civ 1599) vyložil ustanovení o nepřímém porušení tak, že se nevztahují na elektronický přenos a model nepředstavuje rozmnoženinu děl.
+        
+      </li>
+      <li id="radar-3">
+        <div class="l1"><a class="pill tm" href="../sekce/patenty-a-uzitne-vzory.html">Patenty</a><a class="pill tm" href="../stitky/umela-inteligence.html">Umělá inteligence</a><a class="pill juris" href="../stitky/epo.html">EPO</a></div>
+        <a class="rl" href="https://upv.gov.cz/aktuality/informace/tz-pocet-patentu-tykajicich-se-vyuziti-umele-inteligence-v-medicine-mezirocne-roste-o-22-">ÚPV, 10. 12. 2026: studie EPÚ – patentů na využití AI v medicíně přibývá o 22 % ročně</a>: Evropa měla v letech 2020–2024 podíl 23 % mezinárodních patentových rodin v oboru, největší podoblastí je diagnostika.
+        
+      </li>
+    </ul>
+  </section>
+
+  <footer class="foot">
+    <h2>Zkontrolované zdroje</h2>
+    <ul>
+      <li>IPKat: příspěvky z 5. do 11. 12. 2026 (seznam z kanálu blogu, u relevantních plný text).</li>
+      <li>EUR-Lex: rozsudky Tribunálu ve věcech ochranných známek z 9. 12. 2026 a rozsudek SDEU C-456/24 (plné texty, u C-456/24 výrok); vyhledávání dostupné přes prohlížeč.</li>
+      <li>Soudní dvůr EU, tiskové zprávy č. 176–178/2026: k duševnímu vlastnictví žádná (rozsudek C-456/24 tiskovou zprávu neměl).</li>
+      <li>ÚPV, aktuality: tisková zpráva ke studii EPÚ o AI v medicíně (10. 12. 2026); upozornění na výpadek datových schránek (nezařazeno).</li>
+      <li>JUVE Patent: zprávy z 3. do 11. 12. 2026.</li>
+    </ul>
+    <h2>Nedostupné zdroje</h2>
+    <ul>
+      <li>EUIPO (euipo.europa.eu) a web UPC: nedostupné.</li>
+      <li>World Trademark Review, Managing IP: za paywallem.</li>
+    </ul>
+    <h2>Zvolený výklad zadání</h2>
+    <p>Vydání pokrývá období od 5. do 12. 12. 2026. Hlavním tématem je rozsudek SDEU o dodatkových ochranných osvědčeních na základě předběžné otázky českého Nejvyššího správního soudu ve sporu s ÚPV.</p>
+    <p>Ostatní hlavní zprávy jsou rozsudky Tribunálu ve věcech ochranných známek; zahraniční rozhodnutí jsou mezi položkami Ve zkratce. Štítek souběhu je uveden jen tam, kde souběh existuje.</p>
+    <h2>Upozornění</h2>
+    <p>Informativní přehled, nejde o právní službu ani právní radu. Vznikl automatizovaně z veřejně dostupných zdrojů, u části zpráv z komentářů, nikoli z plných textů rozhodnutí, a může obsahovat chyby. Před jakýmkoli použitím ověřte údaje v originálním zdroji.</p>
+    <p><a href="../archiv/">Předchozí vydání</a></p>
+  </footer>
+</main>
+<aside class="side" aria-label="Top rozhodnutí a štítky">
+  <div class="side-inner">
+    <section class="panel klicova">
+      <h2>Top rozhodnutí v uplynulém měsíci</h2>
+      <ol class="kr">
+        <li><a href="../archiv/2026-11-21.html#zprava-1"><span class="kr-o">Tribunál:</span> <span class="kr-n">SOLID 225 a 226 (T-499/25)</span> <span class="kr-p">(zlá víra i po pár dnech užívání označení konkurentem)</span></a></li>
+        <li><a href="../archiv/2026-11-21.html#zprava-2"><span class="kr-o">UPC Milán:</span> <span class="kr-n">Ericsson v AsusTek</span> <span class="kr-p">(námitka FRAND podle čl. 102 SFEU vyloučila zákaz)</span></a></li>
+        <li><a href="../archiv/2026-11-14.html#zprava-1"><span class="kr-o">EUIPO:</span> <span class="kr-n">Truth Social (R 2260/2025-4)</span> <span class="kr-p">(zlá víra při zápisu označení před spuštěním služby)</span></a></li>
+        <li><a href="../archiv/2026-12-05.html#zprava-1"><span class="kr-o">Tribunál:</span> <span class="kr-n">The Standard (T-877/25)</span> <span class="kr-p">(opakované přihlášení užívané varianty bez zlé víry)</span></a></li>
+        <li><a href="../archiv/2026-11-14.html#zprava-2"><span class="kr-o">Pařížský odvolací soud:</span> <span class="kr-n">Meta v APIG a DVP</span> <span class="kr-p">(práva vydavatelů tisku a zneužití dominance)</span></a></li>
+        <li><a href="../archiv/2026-12-12.html#zprava-2"><span class="kr-o">Tribunál:</span> <span class="kr-n">PROPOSEPT (T-872/25)</span> <span class="kr-p">(zlá víra vůči dlouholetému uživateli označení)</span></a></li>
+        <li><a href="../archiv/2026-11-28.html#zprava-1"><span class="kr-o">Tribunál:</span> <span class="kr-n">AIZOON (T-849/25)</span> <span class="kr-p">(stylizace slovní známky neruší důkaz užívání)</span></a></li>
+        <li><a href="../archiv/2026-12-12.html#zprava-1"><span class="kr-o">SDEU:</span> <span class="kr-n">Halozyme v ÚPV (C-456/24)</span> <span class="kr-p">(pomocná látka z registrace nemůže být účinnou látkou pro DOO)</span></a></li>
+        <li><a href="../archiv/2026-11-28.html#zprava-2"><span class="kr-o">Tribunál:</span> <span class="kr-n">kombii (T-840/25)</span> <span class="kr-p">(známka bývalých členů kapely bez zlé víry)</span></a></li>
+        <li><a href="../archiv/2026-11-21.html#zprava-4"><span class="kr-o">SDEU:</span> <span class="kr-n">Austro-Mechana (C-579/24)</span> <span class="kr-p">(licence platformy podle čl. 17 DSM kryje i rozmnožování)</span></a></li>
+      </ol>
+    </section>
+    <section class="panel legend">
+      <h2>Používané štítky</h2>
+      <h3 class="lg-h">Oblast</h3>
+      <ul class="lg-list"><li><a class="pill tm" href="../sekce/ochranne-znamky.html">Ochranné známky</a></li><li><a class="pill tm" href="../sekce/patenty-a-uzitne-vzory.html">Patenty</a></li><li><a class="pill tm" href="../stitky/autorske-pravo.html">Autorské právo</a></li><li><a class="pill tm" href="../stitky/umela-inteligence.html">Umělá inteligence</a></li><li><a class="pill tm" href="../sekce/prumyslove-vzory.html">Průmyslové vzory</a></li><li><a class="pill tm" href="../stitky/geograficka-oznaceni.html">Geografická označení</a></li><li><a class="pill tm" href="../stitky/odrudy-rostlin.html">Odrůdy rostlin</a></li></ul>
+      <h3 class="lg-h">Souběh</h3>
+      <ul class="lg-list"><li><a class="pill comp-yes" href="../stitky/soubeh-s-nekalou-soutezi.html">Souběh s nekalou soutěží</a></li><li><a class="pill comp-yes" href="../stitky/soubeh-se-souteznim-pravem.html">Souběh se soutěžním právem</a></li></ul>
+      <h3 class="lg-h">Jurisdikce</h3>
+    </section>
+  </div>
+</aside>
+</div>
+
+<footer class="site-foot">
+  <div class="inner">legal(zavináč)onajman.cz</div>
+</footer>
+<script>
+(function () {
+  var b = document.getElementById("theme-toggle");
+  if (!b) return;
+  var root = document.documentElement, mq = window.matchMedia("(prefers-color-scheme: dark)");
+  function rezim() { return root.getAttribute("data-theme") || (mq.matches ? "dark" : "light"); }
+  function sync() {
+    var d = rezim() === "dark", text = d ? "Světlý režim" : "Tmavý režim";
+    b.setAttribute("data-dark", d ? "true" : "false");
+    b.setAttribute("aria-label", text);
+    b.querySelector(".tt-label").textContent = text;
+  }
+  b.addEventListener("click", function () {
+    var n = rezim() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", n);
+    try { localStorage.setItem("ipnovinky-rezim", n); } catch (e) {}
+    sync();
+  });
+  if (mq.addEventListener) mq.addEventListener("change", sync);
+  sync();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+{
+  "datum": "2026-12-12",
+  "zkusebni": false,
+  "hlavni_temata": [
+    {
+      "zprava": 1
+    },
+    {
+      "zprava": 2
+    },
+    {
+      "zprava": 3
+    }
+  ],
+  "zpravy": [
+    {
+      "id": 1,
+      "sekce": [
+        "patenty-a-uzitne-vzory"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Patenty"
+        ],
+        "jurisdikce": [
+          "ČR",
+          "EU"
+        ],
+        "soubeh": []
+      },
+      "nadpis": "SDEU: Pomocnou látku z registrace léčiva nelze v řízení o DOO překvalifikovat na účinnou (Halozyme v ÚPV)",
+      "fakta": [
+        "Soudní dvůr EU, druhý senát",
+        "věc C-456/24, Halozyme proti Úřadu průmyslového vlastnictví",
+        "rozsudek z 10. 12. 2026"
+      ],
+      "odstavce": [
+        "Americká společnost Halozyme požádala ÚPV o dodatkové ochranné osvědčení (DOO, SPC) pro kombinaci trastuzumabu a rekombinantní lidské hyaluronidázy (rHuPH20), tedy složek podkožní formy léku Herceptin SC, na základě patentu EP 2 163 643. V rozhodnutí o registraci z roku 2013 je trastuzumab uveden jako účinná látka a rHuPH20 jako nová pomocná látka. Halozyme tvrdila, že rHuPH20 má vlastní léčebný účinek (usnadňuje vstřebání trastuzumabu). ÚPV i Městský soud v Praze žádost zamítly a Nejvyšší správní soud položil SDEU předběžné otázky. Souběžné žádosti v jiných státech dopadly různě (podle JUVE Patent vyhověly mj. Belgie, Itálie, Polsko, zamítly Francie, Nizozemsko, Švédsko).",
+        "Soudní dvůr ve shodě se stanoviskem generálního advokáta Emilioua rozhodl, že podle čl. 1 písm. b) nařízení (ES) č. 469/2009 nelze látku označenou v rozhodnutí o registraci jako „pomocná látka“ v řízení o DOO kvalifikovat jako „účinnou látku“. Patentové úřady jsou vázány klasifikací přijatou při registraci léčiva; DOO má kompenzovat zdržení způsobená posuzováním nových účinných látek, nikoli pomocných. Rozsudek Forsgren (C-631/13) se podle soudu týkal situace, kdy látka nebyla v registraci jasně zařazena.",
+        "K čl. 3 písm. a) nařízení soud zopakoval dvoustupňový test z rozsudku Teva (C-119/22 a C-149/22): kombinace dvou účinných látek je chráněna základním patentem, jen pokud jsou obě látky společně předmětem zveřejněného vynálezu a odborník je k datu podání nebo priority dokáže konkrétně identifikovat."
+      ],
+      "dopad": {
+        "body": [
+          "pro DOO rozhoduje, jak je látka označena v rozhodnutí o registraci",
+          "sjednocení rozdílné praxe národních úřadů v EU, pro ÚPV potvrzení dosavadního postupu",
+          "u kombinací posoudit už při registraci, zda má být látka vedena jako účinná"
+        ]
+      },
+      "podklad": "Vychází z výroku rozsudku (české znění na EUR-Lex) a zprávy JUVE Patent (Konstanze Richter, 11. 12. 2026). Odůvodnění rozsudku v plném znění jsem nečetl.",
+      "zdroj": {
+        "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:62024CJ0456",
+        "nazev": "EUR-Lex"
+      }
+    },
+    {
+      "id": 2,
+      "sekce": [
+        "ochranne-znamky"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Ochranné známky"
+        ],
+        "jurisdikce": [
+          "EU"
+        ],
+        "soubeh": []
+      },
+      "nadpis": "Tribunál: Zápis označení, které výzkumný ústav dlouho užíval, byl zlou vírou (PROPOSEPT)",
+      "fakta": [
+        "Tribunál EU, sedmý senát",
+        "věc T-872/25, Fiterman Pharma v EUIPO – Institutul de Cercetare-Dezvoltare pentru Apicultură (PROPOSEPT), ECLI:EU:T:2026:840",
+        "rozsudek z 9. 12. 2026"
+      ],
+      "odstavce": [
+        "Rumunská společnost Fiterman Pharma si v roce 2009 přihlásila slovní známku EU PROPOSEPT (třídy 5, 35 a 42). Rumunský výzkumný ústav pro včelařství označení užíval pro výrobky své apiterapeutické výroby od roku 1993 a v roce 2023 navrhl prohlášení známky za neplatnou pro zlou víru (čl. 51 odst. 1 písm. b) nařízení (ES) č. 40/94). Zrušovací oddělení i odvolací senát mu vyhověly; národní soudy už předtím zneplatnily pro zlou víru i národní známku přihlašovatele se stejným označením.",
+        "Tribunál žalobu zamítl. Národní rozhodnutí mezi stejnými stranami o totožné známce jsou objektivní okolností, k níž lze přihlédnout. Vědomost o cizím užívání lze presumovat z jeho dlouhého trvání a obecné známosti v daném odvětví; není nutné prokázat, kdy došlo k prvnímu přímému kontaktu stran. Rešerše by navíc odhalily dvě dřívější přihlášky ústavu. Ke zlé víře není nutné, aby navrhovatel měl starší zapsané právo.",
+        "Tribunál přitom kriticky hodnotil důkazní hodnotu prohlášení vyhotoveného samotným ústavem po letech; ve spojení s dalšími doklady však dlouhodobé užívání potvrdilo. Rozhodující byly totožnost označení, částečná totožnost zboží, vědomost přihlašovatele a jeho nepoctivý úmysl."
+      ],
+      "dopad": {
+        "body": [
+          "dlouhodobé užívání neregistrovaného označení může stačit ke zneplatnění cizí známky pro zlou víru",
+          "národní rozsudky o zlé víře mezi stejnými stranami mají v řízení u EUIPO váhu",
+          "dokládat užívání primárními doklady, ne jen dodatečnými prohlášeními"
+        ]
+      },
+      "podklad": "Vychází z plného textu rozsudku (anglické znění na EUR-Lex).",
+      "zdroj": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0872",
+        "nazev": "EUR-Lex"
+      }
+    },
+    {
+      "id": 3,
+      "sekce": [
+        "ochranne-znamky"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Ochranné známky"
+        ],
+        "jurisdikce": [
+          "EU"
+        ],
+        "soubeh": []
+      },
+      "nadpis": "Tribunál: Hry pro kasina kupují profesionálové, Novomatic se známkami HOT proti EGT neuspěl",
+      "fakta": [
+        "Tribunál EU, sedmý senát",
+        "věc T-665/25, Novomatic v EUIPO – Euro Games Technology (EXTREMELY HOT), ECLI:EU:T:2026:835, a souběžné věci T-666/25 až T-669/25",
+        "rozsudky z 9. 12. 2026"
+      ],
+      "odstavce": [
+        "Společnost Novomatic navrhla prohlášení neplatnosti účinků mezinárodních zápisů obrazových známek společnosti Euro Games Technology (EXTREMELY HOT, SUPREME HOT, ULTIMATE HOT, 20 SUPER HOT, 100 SUPER HOT) na základě svých starších slovních známek EU Xtra Hot, ULTRA HOT a SIZZLING HOT pro software a herní zařízení (třídy 9 a 28). Zrušovací oddělení návrhu u známky EXTREMELY HOT z velké části vyhovělo, odvolací senát však pravděpodobnost záměny vyloučil.",
+        "Tribunál žalobu ve věci T-665/25 zamítl. Zboží starších známek je určeno profesionálům z kasin a heren, kteří software kupují k instalaci do herních automatů; hráči hry nevnímají jako software a ochrana starších známek se na samotné hry nevztahuje. Relevantní veřejnost proto tvoří jen profesionálové s vysokou úrovní pozornosti, i když jde o zboží, které by jinak mohlo být běžným spotřebním zbožím.",
+        "Shoda spočívala jen ve slabých prvcích („xtr“, „hot“); spojení SIZZLING HOT je pro anglicky mluvící veřejnost velmi slabě rozlišující. Profesionálové se zaměří spíše na celkovou podobu označení. Ve stejný den Tribunál rozhodl i čtyři souběžné věci, v nichž odvolací senát rovněž pravděpodobnost záměny vyloučil."
+      ],
+      "dopad": {
+        "body": [
+          "u zboží pro profesionální odběratele počítat s vyšší pozorností a menší ochranou slabých prvků",
+          "slovo „hot“ u herních automatů samo zaměnitelnost nezaloží",
+          "rodina známek se společným slabým prvkem nemusí zajistit širší ochranu"
+        ]
+      },
+      "podklad": "Vychází z plného textu rozsudku ve věci T-665/25 (anglické znění na EUR-Lex); u souběžných věcí T-666/25 až T-669/25 jsem četl jen údaje ve výsledcích vyhledávání EUR-Lex.",
+      "zdroj": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0665",
+        "nazev": "EUR-Lex"
+      }
+    }
+  ],
+  "na_radar": [
+    {
+      "sekce": [
+        "ochranne-znamky"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Ochranné známky"
+        ],
+        "jurisdikce": [
+          "Německo"
+        ],
+        "soubeh": []
+      },
+      "odkaz": {
+        "url": "https://ipkitten.blogspot.com/2026/12/neuschwansteiner-invalidly-ever-after.html",
+        "text": "BGH: Známka „Neuschwansteiner“ pro nápoje není zeměpisným údajem, ale chybí jí rozlišovací způsobilost"
+      },
+      "text": "Spolkový soudní dvůr potvrdil neplatnost německé známky z roku 2005 pro kávu, čaj, piva a nealkoholické nápoje.",
+      "detail": {
+        "fakta": [
+          "Spolkový soudní dvůr (BGH)",
+          "sp. zn. I ZB 10/26",
+          "komentář IPKat z 10. 12. 2026; datum rozhodnutí komentář neuvádí"
+        ],
+        "zdroj": {
+          "url": "https://ipkitten.blogspot.com/2026/12/neuschwansteiner-invalidly-ever-after.html",
+          "nazev": "IPKat"
+        },
+        "odstavce": [
+          "Slovní známka „Neuschwansteiner“ byla v Německu zapsána v roce 2005 pro kávu, čaj, piva a nealkoholické nápoje. Na návrh třetí osoby ji Německý úřad pro patenty a známky prohlásil za neplatnou jako zeměpisný údaj a Spolkový patentový soud to potvrdil. Majitel se odvolával na to, že soudy EU uznaly unijní známku NEUSCHWANSTEIN.",
+          "BGH neplatnost potvrdil, ale z jiného důvodu. Název zámku sice veřejnost vnímá jako označení místa, nápoje však z areálu zámku nepocházejí a ani se to nedá očekávat. Pouhá subjektivní „aura“ zámku nepředstavuje vlastnost zboží spojenou s místem (jako řemeslo, tradice či klima), takže známka zeměpisný původ nápojů nepopisuje (test Chiemsee).",
+          "Známce však chybí rozlišovací způsobilost: podle rozhodnutí KÖLNER DOM veřejnost označení chápe jen jako odkaz na architektonickou památku, ne jako údaj o obchodním původu, i kdyby bylo umístěno na etiketě či víčku."
+        ],
+        "dopad": {
+          "body": [
+            "názvy památek a turistických cílů se jako známky pro běžné zboží zapisují obtížně",
+            "rozdíl oproti unijní známce NEUSCHWANSTEIN ukazuje, že národní a unijní posouzení se mohou lišit",
+            "k zeměpisným výrazům srov. novou společnou praxi CP18 (Týden v IP 21. 11. 2026)"
+          ]
+        },
+        "podklad": "Vychází z komentáře IPKat (Marcel Pemsel, 10. 12. 2026). Samotné rozhodnutí jsem nečetl."
+      }
+    },
+    {
+      "sekce": [
+        "ostatni"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Autorské právo",
+          "Umělá inteligence"
+        ],
+        "jurisdikce": [
+          "Spojené království"
+        ],
+        "soubeh": []
+      },
+      "odkaz": {
+        "url": "https://ipkitten.blogspot.com/2026/12/stability-ai-v-getty-images-sparkly.html",
+        "text": "Court of Appeal: Model AI Stability není „porušující rozmnoženinou“, Getty Images neuspěla (IPKat, 11. 12. 2026)"
+      },
+      "text": "Odvolací soud ([2026] EWCA Civ 1599) vyložil ustanovení o nepřímém porušení tak, že se nevztahují na elektronický přenos a model nepředstavuje rozmnoženinu děl."
+    },
+    {
+      "sekce": [
+        "patenty-a-uzitne-vzory"
+      ],
+      "stitky": {
+        "oblasti": [
+          "Patenty",
+          "Umělá inteligence"
+        ],
+        "jurisdikce": [
+          "EPO"
+        ],
+        "soubeh": []
+      },
+      "odkaz": {
+        "url": "https://upv.gov.cz/aktuality/informace/tz-pocet-patentu-tykajicich-se-vyuziti-umele-inteligence-v-medicine-mezirocne-roste-o-22-",
+        "text": "ÚPV, 10. 12. 2026: studie EPÚ – patentů na využití AI v medicíně přibývá o 22 % ročně"
+      },
+      "text": "Evropa měla v letech 2020–2024 podíl 23 % mezinárodních patentových rodin v oboru, největší podoblastí je diagnostika."
+    }
+  ],
+  "klicova_rozhodnuti": [
+    {
+      "vydani": "2026-11-21",
+      "zprava": 1,
+      "organ": "Tribunál",
+      "nazev": "SOLID 225 a 226 (T-499/25)",
+      "popis": "zlá víra i po pár dnech užívání označení konkurentem"
+    },
+    {
+      "vydani": "2026-11-21",
+      "zprava": 2,
+      "organ": "UPC Milán",
+      "nazev": "Ericsson v AsusTek",
+      "popis": "námitka FRAND podle čl. 102 SFEU vyloučila zákaz"
+    },
+    {
+      "vydani": "2026-11-14",
+      "zprava": 1,
+      "organ": "EUIPO",
+      "nazev": "Truth Social (R 2260/2025-4)",
+      "popis": "zlá víra při zápisu označení před spuštěním služby"
+    },
+    {
+      "vydani": "2026-12-05",
+      "zprava": 1,
+      "organ": "Tribunál",
+      "nazev": "The Standard (T-877/25)",
+      "popis": "opakované přihlášení užívané varianty bez zlé víry"
+    },
+    {
+      "vydani": "2026-11-14",
+      "zprava": 2,
+      "organ": "Pařížský odvolací soud",
+      "nazev": "Meta v APIG a DVP",
+      "popis": "práva vydavatelů tisku a zneužití dominance"
+    },
+    {
+      "vydani": "2026-12-12",
+      "zprava": 2,
+      "organ": "Tribunál",
+      "nazev": "PROPOSEPT (T-872/25)",
+      "popis": "zlá víra vůči dlouholetému uživateli označení"
+    },
+    {
+      "vydani": "2026-11-28",
+      "zprava": 1,
+      "organ": "Tribunál",
+      "nazev": "AIZOON (T-849/25)",
+      "popis": "stylizace slovní známky neruší důkaz užívání"
+    },
+    {
+      "vydani": "2026-12-12",
+      "zprava": 1,
+      "organ": "SDEU",
+      "nazev": "Halozyme v ÚPV (C-456/24)",
+      "popis": "pomocná látka z registrace nemůže být účinnou látkou pro DOO"
+    },
+    {
+      "vydani": "2026-11-28",
+      "zprava": 2,
+      "organ": "Tribunál",
+      "nazev": "kombii (T-840/25)",
+      "popis": "známka bývalých členů kapely bez zlé víry"
+    },
+    {
+      "vydani": "2026-11-21",
+      "zprava": 4,
+      "organ": "SDEU",
+      "nazev": "Austro-Mechana (C-579/24)",
+      "popis": "licence platformy podle čl. 17 DSM kryje i rozmnožování"
+    }
+  ],
+  "paticka": {
+    "zkontrolovane": [
+      "IPKat: příspěvky z 5. do 11. 12. 2026 (seznam z kanálu blogu, u relevantních plný text).",
+      "EUR-Lex: rozsudky Tribunálu ve věcech ochranných známek z 9. 12. 2026 a rozsudek SDEU C-456/24 (plné texty, u C-456/24 výrok); vyhledávání dostupné přes prohlížeč.",
+      "Soudní dvůr EU, tiskové zprávy č. 176–178/2026: k duševnímu vlastnictví žádná (rozsudek C-456/24 tiskovou zprávu neměl).",
+      "ÚPV, aktuality: tisková zpráva ke studii EPÚ o AI v medicíně (10. 12. 2026); upozornění na výpadek datových schránek (nezařazeno).",
+      "JUVE Patent: zprávy z 3. do 11. 12. 2026."
+    ],
+    "nedostupne": [
+      "EUIPO (euipo.europa.eu) a web UPC: nedostupné.",
+      "World Trademark Review, Managing IP: za paywallem."
+    ],
+    "vyklad": [
+      "Vydání pokrývá období od 5. do 12. 12. 2026. Hlavním tématem je rozsudek SDEU o dodatkových ochranných osvědčeních na základě předběžné otázky českého Nejvyššího správního soudu ve sporu s ÚPV.",
+      "Ostatní hlavní zprávy jsou rozsudky Tribunálu ve věcech ochranných známek; zahraniční rozhodnutí jsou mezi položkami Ve zkratce. Štítek souběhu je uveden jen tam, kde souběh existuje."
+    ]
+  }
+}
