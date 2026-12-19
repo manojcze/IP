@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="cs" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Týden v IP</title>
+<meta name="description" content="GA SDEU: Po brexitu nelze neplatnost opřít o zvýšenou rozlišovací způsobilost získanou v UK (Shopify); EUIPO: Velký senát posoudí, zda jsou „computer software“ a „SaaS“ dost přesné pojmy (KIRA/QIRA)">
+<meta name="robots" content="noindex, nofollow">
+<script>
+try { var t = localStorage.getItem("ipnovinky-rezim"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+<script>
+(function () {
+  var k = "ipnovinky-pristup", t = "9f3fbf13";
+  try { if (localStorage.getItem(k) === t || sessionStorage.getItem(k) === t) document.documentElement.classList.add("ok"); } catch (e) {}
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: hlavička a navigace sekcí, vlevo obsah (karty seskupené podle sekcí), vpravo seznam všech vydání */
+:root {
+  --bg: #f6f6f4;
+  --surface: #ffffff;
+  --ink: #161616;
+  --muted: #5e5e5e;
+  --line: #dddddd;
+  --navy: #1b3a6b;
+  --accent: #1d4f91;
+  --accent-soft: #e7eef8;
+  --title: #1b3a6b;
+  --tm: #161616;
+  --tm-soft: #ececea;
+  --ip: #6a4fa3;
+  --ip-soft: #ece7f6;
+  --comp: #b8500a;
+  --comp-soft: #fde9d9;
+  --pv: #0d7a70;
+  --pv-soft: #dcf2ef;
+  --pat: #2e7d32;
+  --pat-soft: #e1f1e2;
+  --old-soft: #ececea;
+  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121212; --surface: #1b1b1b; --ink: #ececec; --muted: #a2a2a2; --line: #333333; --navy: #15294a;
+    --accent: #8fb3ea; --accent-soft: #1d2b44; --title: #9dbcf0;
+    --tm: #ececec; --tm-soft: #2a2a2a; --ip: #b39ae6; --ip-soft: #2c2447; --comp: #f19a5b; --comp-soft: #4a2a12;
+    --pv: #5cc8bc; --pv-soft: #143a37; --pat: #82c886; --pat-soft: #1c3a1f; --old-soft: #2a2a2a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121212; --surface: #1b1b1b; --ink: #ececec; --muted: #a2a2a2; --line: #333333; --navy: #15294a;
+  --accent: #8fb3ea; --accent-soft: #1d2b44; --title: #9dbcf0;
+  --tm: #ececec; --tm-soft: #2a2a2a; --ip: #b39ae6; --ip-soft: #2c2447; --comp: #f19a5b; --comp-soft: #4a2a12;
+  --pv: #5cc8bc; --pv-soft: #143a37; --pat: #82c886; --pat-soft: #1c3a1f; --old-soft: #2a2a2a;
+  color-scheme: dark;
+}
+.s-nekala-soutez { --sc: var(--ink); --sc-soft: var(--tm-soft); }
+.s-ochranne-znamky { --sc: var(--ink); --sc-soft: var(--tm-soft); }
+.s-prumyslove-vzory { --sc: var(--ink); --sc-soft: var(--tm-soft); }
+.s-patenty-a-uzitne-vzory { --sc: var(--ink); --sc-soft: var(--tm-soft); }
+.s-ostatni { --sc: var(--ink); --sc-soft: var(--tm-soft); }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.6; }
+a:focus-visible { outline: 2px solid var(--tm); outline-offset: 2px; border-radius: 2px; }
+.inner { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+
+header.top { background: var(--navy); color: #f3f6fb; padding: 26px 0 22px; }
+header.top .inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px 20px; }
+.head-main { min-width: 0; }
+.theme-toggle { flex: none; display: inline-flex; align-items: center; gap: 8px; margin-top: 2px; padding: 6px 4px; background: none; border: 0; color: #d3dcea; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.theme-toggle:hover { color: #fff; }
+.theme-toggle:focus-visible { outline: 2px solid #d3dcea; outline-offset: 2px; border-radius: 4px; }
+.tt-track { position: relative; width: 36px; height: 20px; border-radius: 999px; background: rgba(255, 255, 255, .18); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .35); transition: background .15s ease; }
+.tt-thumb { position: absolute; top: 3px; left: 3px; width: 14px; height: 14px; border-radius: 50%; background: #fff; transition: transform .15s ease; }
+.theme-toggle[data-dark="true"] .tt-track { background: #5f83bf; }
+.theme-toggle[data-dark="true"] .tt-thumb { transform: translateX(16px); }
+@media (max-width: 480px) { .tt-label { display: none; } }
+.brand { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #b8c6de; font-weight: 600; }
+header.top h1 a { color: inherit; text-decoration: none; }
+header.top h1 a:hover { text-decoration: none; }
+header.top h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(28px, 6vw, 38px); line-height: 1.15; margin: 6px 0 10px; text-wrap: balance; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: #d3dcea; }
+.meta-row strong { color: #fff; font-weight: 600; }
+.ai-note { background: var(--navy); color: #aebcd4; font-size: 12px; line-height: 1.4; border-bottom: 1px solid rgba(255, 255, 255, .08); }
+.ai-note .inner { padding-top: 6px; padding-bottom: 6px; }
+.ai-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; }
+.ai-note .logout { margin-left: auto; color: inherit; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.ai-note .logout:hover, .ai-note .logout:focus-visible { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+
+.issue-head { margin: 0 0 16px; }
+.issue-date { font-family: var(--font-display); font-weight: 600; font-size: clamp(24px, 4.6vw, 30px); line-height: 1.2; margin: 0; text-wrap: balance; }
+.issue-meta { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+.issue-meta span + span::before { content: "·"; margin: 0 8px; }
+
+nav.sections { background: var(--surface); border-bottom: 1px solid var(--line); }
+nav.sections .inner { display: flex; align-items: center; gap: 4px 16px; }
+nav.sections ul { flex: 1 1 auto; min-width: 0; list-style: none; margin: 0; padding: 0; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+.search { position: relative; flex: 0 0 auto; display: flex; align-items: center; }
+.search input { width: 200px; font: inherit; font-size: 14.5px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 2px; padding: 7px 36px 7px 14px; }
+.search input::placeholder { color: var(--muted); }
+.search input:focus { outline: 2px solid var(--tm); outline-offset: 1px; }
+.search button { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border: 0; border-radius: 50%; background: none; color: var(--muted); cursor: pointer; display: grid; place-items: center; }
+.search button:hover { color: var(--ink); }
+.search button:focus-visible { outline: 2px solid var(--tm); }
+@media (max-width: 1239px) {
+  nav.sections .inner { flex-wrap: wrap; }
+  nav.sections ul { flex-basis: 100%; }
+  .search { flex: 1 1 100%; padding-bottom: 10px; }
+  .search input { width: 100%; }
+}
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.search-big input { width: 100%; font: inherit; font-size: 18px; color: var(--ink); background: var(--surface); border: 1px solid var(--muted); border-radius: 3px; padding: 12px 16px; }
+.search-big input:focus { outline: 2px solid var(--tm); outline-offset: 1px; }
+.search-info { margin: 10px 0 16px; font-size: 14px; color: var(--muted); }
+.hits { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.hit { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 14px 18px; }
+.hit-meta { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.hit-meta a { color: inherit; }
+.hit-t { display: inline; font-family: var(--font-display); font-weight: 600; font-size: 19px; line-height: 1.3; color: var(--title); text-decoration: none; }
+.hit-t:hover { text-decoration: underline; }
+.hit-x { margin: 6px 0 8px; font-size: 15px; max-width: 78ch; }
+.hit-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.hits mark { background: var(--comp-soft); color: inherit; border-radius: 3px; padding: 0 2px; }
+nav.sections ul::-webkit-scrollbar { display: none; }
+nav.sections li:first-child a { padding-left: 0; }
+nav.sections a { display: block; padding: 13px 12px 10px; font-weight: 600; font-size: 15px; color: var(--muted); text-decoration: none; border-bottom: 3px solid transparent; white-space: nowrap; }
+nav.sections a:hover { color: var(--ink); }
+nav.sections a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--sc, var(--ink)); }
+nav.sections li.li-arch { margin-left: auto; padding-left: 8px; }
+nav.sections a.nl-arch { margin: 7px 0; padding: 6px 14px; border: 0; border-radius: 2px; background: var(--tm-soft); color: var(--tm); }
+nav.sections a.nl-arch:hover { color: var(--tm); box-shadow: inset 0 0 0 1.5px var(--tm); }
+nav.sections a.nl-arch[aria-current="page"] { background: var(--tm); color: var(--surface); }
+
+.layout { max-width: 1180px; margin: 0 auto; padding: 22px 16px 56px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+.content { min-width: 0; max-width: 760px; }
+@media (min-width: 980px) {
+  .layout.has-side { grid-template-columns: minmax(0, 1fr) 290px; gap: 40px; }
+  /* Pravý sloupec se posouvá spolu se stránkou (bez vlastního posuvníku). */
+}
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 16px 18px 14px; }
+.panel + .panel { margin-top: 16px; }
+.panel h2 { font-family: var(--font-body); font-size: 12.5px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
+.kr { list-style: none; margin: 6px 0 0; padding: 0; counter-reset: kr; }
+.kr li { counter-increment: kr; display: grid; grid-template-columns: 20px minmax(0, 1fr); padding: 8px 0; border-top: 1px solid var(--line); font-size: 14.5px; line-height: 1.4; }
+.kr li:first-child { border-top: 0; padding-top: 2px; }
+.kr li::before { content: counter(kr) "."; color: var(--muted); font-size: 13px; font-weight: 600; padding-top: 1px; font-variant-numeric: tabular-nums; }
+.kr a { color: var(--ink); text-decoration: none; }
+.kr .kr-o { font-weight: 600; }
+.kr .kr-n { font-weight: 600; color: var(--title); }
+.kr .kr-p { color: var(--muted); }
+.kr a:hover .kr-n, .kr a:focus-visible .kr-n { text-decoration: underline; text-underline-offset: 2px; }
+.issues .month { font-size: 13px; font-weight: 600; color: var(--muted); margin: 14px 0 4px; }
+.issues h2 + .month { margin-top: 4px; }
+.issues ol { list-style: none; margin: 0; padding: 0; }
+.issues ol a { display: block; padding: 7px 10px; margin: 0 -10px; border-radius: 2px; text-decoration: none; color: var(--ink); }
+.issues ol a:hover { background: var(--bg); }
+.issues ol a[aria-current="page"] { background: var(--tm-soft); color: var(--tm); }
+.issues .d { display: block; font-weight: 600; font-variant-numeric: tabular-nums; }
+.issues .m { display: block; font-size: 13px; color: var(--muted); }
+.issues .arch-link { margin: 10px 0 0; padding-top: 10px; border-top: 1px solid var(--line); font-size: 14px; }
+.issues .arch-link a { color: var(--tm); font-weight: 600; text-decoration: none; }
+.legend .lg-h { font-size: 13px; font-weight: 600; color: var(--muted); margin: 12px 0 6px; }
+.legend h2 + .lg-h { margin-top: 4px; }
+.legend .lg-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.legend .pill { white-space: normal; line-height: 1.3; padding: 4px 10px; }
+
+.trial { margin: 0 0 18px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 3px; background: var(--surface); font-size: 14px; color: var(--muted); }
+.trial strong { color: var(--ink); }
+.lead { margin: 0 0 8px; color: var(--muted); }
+.empty { padding: 22px 20px; background: var(--surface); border: 1px dashed var(--line); border-radius: 3px; color: var(--muted); }
+
+.summary { margin: 0; padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; }
+.summary h2, .section-title { font-family: var(--font-display); font-size: 19px; margin: 0 0 8px; font-weight: 600; }
+.summary ul { margin: 0; padding: 0; list-style: none; }
+.summary li { padding: 9px 0; border-top: 1px solid var(--line); }
+.summary li:first-child { border-top: 0; padding-top: 2px; }
+.summary li:last-child { padding-bottom: 0; }
+.summary a { font-family: var(--font-display); font-weight: 600; font-size: 18px; line-height: 1.35; color: var(--title); text-decoration: none; text-wrap: balance; }
+.summary a:hover, .summary a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 980px) {
+  .summary a { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-wrap: nowrap; }
+}
+
+.pill { display: inline-block; font-size: 12px; font-weight: 600; line-height: 1; padding: 5px 8px; letter-spacing: .01em; border-radius: 2px; white-space: nowrap; }
+.pill.tm { background: var(--tm-soft); color: var(--tm); }
+.pill.ip { background: var(--ip-soft); color: var(--ip); }
+.pill.comp-yes { background: transparent; color: var(--comp); box-shadow: inset 0 0 0 1px var(--comp); }
+.pill.juris { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--muted); font-weight: 500; }
+.pill.old { background: var(--old-soft); color: var(--muted); }
+.pill.typ { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1px var(--line); font-weight: 500; }
+a.pill { text-decoration: none; }
+a.pill:hover, a.pill:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
+
+.sec { margin-top: 30px; }
+.sec-h { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; font-family: var(--font-display); font-size: 24px; line-height: 1.2; font-weight: 600; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--sc); }
+.sec-h .n { font-family: var(--font-body); font-size: 13px; font-weight: 600; line-height: 1; color: var(--sc); background: var(--sc-soft); border-radius: 2px; padding: 5px 9px; }
+.sec-h .all { margin-left: auto; font-family: var(--font-body); font-size: 14px; font-weight: 600; color: var(--sc); text-decoration: none; }
+.sec-h .all:hover { text-decoration: underline; }
+
+.cards { display: flex; flex-direction: column; gap: 18px; }
+.card { position: relative; scroll-margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 20px 22px 18px; }
+.card .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.card h3 { font-family: var(--font-display); font-weight: 600; font-size: 21px; line-height: 1.3; margin: 0 0 6px; text-wrap: balance; color: var(--title); }
+.card .facts { font-size: 13.5px; color: var(--muted); margin: 0 0 12px; }
+.card .facts span + span::before { content: "·"; margin: 0 8px; font-weight: 400; }
+.facts .org { font-weight: 600; color: var(--ink); }
+.card p { margin: 0 0 10px; max-width: 78ch; }
+.card .why { margin: 12px 0 0; padding: 10px 12px; background: var(--bg); border-radius: 2px; font-size: 14.5px; }
+.card .why b { font-weight: 600; }
+.why ul { margin: 4px 0 0; padding-left: 18px; }
+.why li { margin: 2px 0; }
+.why li::marker { color: var(--muted); }
+.card .basis { font-size: 13px; color: var(--muted); margin-top: 10px; }
+.card .src-line { margin: -4px 0 14px; }
+.card-foot { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin-top: 12px; }
+.card .src, .more .src { font-weight: 600; font-size: 14.5px; color: var(--tm); text-decoration: none; border-bottom: 1.5px solid currentColor; padding-bottom: 1px; }
+.card .src:hover, .card .src:focus-visible, .more .src:hover, .more .src:focus-visible { background: var(--tm-soft); }
+.card .also { font-size: 13.5px; color: var(--muted); }
+.card a.also, .card .also a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+.card a.also:hover, .card .also a:hover { color: var(--ink); }
+
+.radar { margin-top: 32px; scroll-margin-top: 16px; }
+.radar ul { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.radar li { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 12px 14px; font-size: 15px; }
+.radar li .l1 { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
+.radar li > a.rl { color: var(--title); font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; }
+.radar li .note { color: var(--muted); font-size: 13.5px; margin-top: 4px; }
+.radar li .note a { color: inherit; }
+.radar.compact { margin-top: 18px; }
+.more { margin-top: 8px; }
+.more summary { cursor: pointer; font-size: 14px; font-weight: 600; color: var(--muted); width: fit-content; }
+.more summary:hover { color: var(--ink); }
+.more summary:focus-visible { outline: 2px solid var(--tm); outline-offset: 2px; border-radius: 2px; }
+.more-body { margin-top: 10px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.more-body p { margin: 0 0 10px; max-width: 78ch; }
+.more-body .facts { font-size: 13.5px; color: var(--muted); }
+.more-body .facts span + span::before { content: "·"; margin: 0 8px; font-weight: 400; }
+.more-body .src-line { margin: -4px 0 12px; }
+.more-body .why { padding: 10px 12px; background: var(--bg); border-radius: 2px; font-size: 14.5px; }
+.more-body .why b { font-weight: 600; }
+.more-body .basis { font-size: 13px; color: var(--muted); margin-bottom: 0; }
+.radar.compact .section-title { font-size: 17px; }
+
+.grp + .grp { margin-top: 34px; }
+.grp-h { font-family: var(--font-display); font-size: 20px; font-weight: 600; margin: 22px 0 12px; }
+.grp-h a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.grp-h a:hover { border-bottom-color: currentColor; }
+
+.arch { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.arch > li { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 16px 20px; }
+.arch h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-family: var(--font-display); font-size: 21px; font-weight: 600; margin: 0; }
+.arch h2 a { color: var(--ink); text-decoration: none; }
+.arch h2 a:hover { color: var(--tm); }
+.arch .m { margin: 2px 0 8px; font-size: 14px; color: var(--muted); }
+.arch ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; font-size: 15px; }
+.arch ul a { color: var(--title); text-decoration: none; border-bottom: 1px solid var(--line); }
+.arch ul a:hover { color: var(--tm); border-bottom-color: var(--tm); }
+
+footer.foot { margin-top: 34px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+footer.foot h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 6px; color: var(--ink); font-family: var(--font-body); font-weight: 600; }
+footer.foot ul { margin: 0 0 12px; padding-left: 18px; }
+footer.foot p { margin: 0 0 8px; }
+footer.foot a { color: var(--ink); }
+.site-foot { border-top: 1px solid var(--line); background: var(--surface); font-size: 14px; color: var(--muted); }
+.site-foot .inner { padding-top: 18px; padding-bottom: 22px; }
+
+@media (max-width: 480px) {
+  .card { padding: 16px 16px 14px; }
+  .card h3 { font-size: 19px; }
+  .sec-h { font-size: 21px; }
+  .sec-h .all { margin-left: 0; width: 100%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .card .src { transition: background .15s ease; }
+}
+html:not(.ok) body > :not(.gate) { display: none !important; }
+html.ok .gate { display: none; }
+.gate { min-height: 100vh; display: grid; grid-template-rows: 1fr auto 1fr; justify-items: center; padding: 24px 16px; }
+.gate-box { grid-row: 2; width: 100%; max-width: 380px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--navy); border-radius: 4px; padding: 24px 24px 22px; }
+.gate .gate-msg { margin: 0 0 14px; font-size: 18px; font-weight: 600; color: var(--ink); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.gate-row { display: flex; gap: 8px; }
+.gate input { flex: 1; min-width: 0; font: inherit; font-size: 16px; color: var(--ink); background: var(--surface); border: 1px solid var(--muted); border-radius: 3px; padding: 10px 12px; }
+.gate input:focus-visible, .gate button:focus-visible { outline: 2px solid var(--tm); outline-offset: 2px; }
+.gate button { font: inherit; font-weight: 600; font-size: 16px; color: #fff; background: var(--navy); border: 0; border-radius: 3px; padding: 10px 18px; cursor: pointer; }
+.gate button:hover { background: var(--accent); }
+.gate .gate-err { margin: 12px 0 0; color: var(--comp); font-weight: 600; font-size: 14px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .gate button { background: var(--accent); color: var(--bg); } }
+:root[data-theme="dark"] .gate button { background: var(--accent); color: var(--bg); }
+</style>
+</head>
+<body>
+<div class="gate">
+  <form class="gate-box" id="gate-form" autocomplete="off">
+    <p class="gate-msg">Obsah je přístupný jen s heslem.</p>
+    <label class="sr" for="gate-pw">Heslo</label>
+    <div class="gate-row">
+      <input id="gate-pw" name="heslo" type="password" required autofocus>
+      <button type="submit">Vstoupit</button>
+    </div>
+    <p class="gate-err" id="gate-err" role="alert" hidden>Nesprávné heslo, zkuste to znovu.</p>
+    <noscript><p class="gate-err">Pro zobrazení stránky je potřeba povolit JavaScript.</p></noscript>
+  </form>
+</div>
+<script>
+(function () {
+  var k = "ipnovinky-pristup", t = "9f3fbf13";
+  function h(s) {
+    var x = 0x811c9dc5, b = new TextEncoder().encode("ipnovinky:" + s);
+    for (var i = 0; i < b.length; i++) { x ^= b[i]; x = Math.imul(x, 0x01000193) >>> 0; }
+    return ("0000000" + x.toString(16)).slice(-8);
+  }
+  var f = document.getElementById("gate-form"), pw = document.getElementById("gate-pw"), err = document.getElementById("gate-err");
+  // Odhlásit: smaže uložený přístup a vrátí na úvodní stránku s přihlášením.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("#odhlasit") : null;
+    if (!a) return;
+    e.preventDefault();
+    try { localStorage.removeItem(k); } catch (e1) {}
+    try { sessionStorage.removeItem(k); } catch (e2) {}
+    location.replace(a.href);
+  });
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (h(pw.value) !== t) { err.hidden = false; pw.select(); return; }
+    try { localStorage.setItem(k, t); } catch (e1) { try { sessionStorage.setItem(k, t); } catch (e2) {} }
+    document.documentElement.classList.add("ok");
+    if (window.prizpusobTitulky) window.prizpusobTitulky();
+    var a = location.hash && document.getElementById(location.hash.slice(1));
+    if (a) a.scrollIntoView({ behavior: "instant", block: "start" }); else window.scrollTo({ top: 0, behavior: "instant" });
+  });
+})();
+</script>
+
+<div class="ai-note">
+  <div class="inner ai-row"><span role="note">AI automatizovaný výstup pro osobní potřebu. Zákaz šíření a užívání pro jiné než edukativní účely. Nenahrazuje originální zdroje 🤓</span><a class="logout" id="odhlasit" href=".././">Odhlásit</a></div>
+</div>
+
+<header class="top">
+  <div class="inner">
+    <div class="head-main">
+      <div class="brand">Nové vydání vždy v sobotu ráno</div>
+      <h1><a href=".././">Týden v IP</a></h1>
+    </div>
+    <button class="theme-toggle" id="theme-toggle" type="button" data-dark="false" aria-label="Tmavý režim">
+      <span class="tt-track" aria-hidden="true"><span class="tt-thumb"></span></span>
+      <span class="tt-label">Tmavý režim</span>
+    </button>
+  </div>
+</header>
+
+<nav class="sections" aria-label="Sekce">
+  <div class="inner">
+    <ul>
+      <li><a class="nl" href=".././">Aktuální vydání</a></li>
+      <li><a class="nl s-nekala-soutez" href="../sekce/nekala-soutez.html">Nekalá soutěž</a></li>
+      <li><a class="nl s-ochranne-znamky" href="../sekce/ochranne-znamky.html">Ochranné známky</a></li>
+      <li><a class="nl s-prumyslove-vzory" href="../sekce/prumyslove-vzory.html">Průmyslové vzory</a></li>
+      <li><a class="nl s-patenty-a-uzitne-vzory" href="../sekce/patenty-a-uzitne-vzory.html">Patenty a užitné vzory</a></li>
+      <li><a class="nl s-ostatni" href="../sekce/ostatni.html">Ostatní</a></li>
+      <li class="li-arch"><a class="nl nl-arch" href="../archiv/">Předchozí vydání</a></li>
+    </ul>
+    <form class="search" role="search" action="../hledani.html" method="get">
+      <label class="sr" for="q-nav">Hledat ve zprávách</label>
+      <input id="q-nav" name="q" type="search" placeholder="Hledat ve zprávách…" autocomplete="off">
+      <button type="submit" aria-label="Hledat"><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12.7 12.7 17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    </form>
+  </div>
+</nav>
+
+<div class="layout has-side">
+<main class="content">
+  <div class="issue-head">
+    <h2 class="issue-date">Sobota 19. prosince 2026</h2>
+    <p class="issue-meta"><span>5 hlavních zpráv · 4 ve zkratce</span></p>
+  </div>
+
+  <section class="summary" aria-labelledby="sum-h">
+    <h2 id="sum-h">Hlavní zprávy</h2>
+    <ul>
+      <li><a href="#zprava-1">GA SDEU: Po brexitu nelze neplatnost opřít o zvýšenou rozlišovací způsobilost získanou v UK (Shopify)</a></li>
+      <li><a href="#zprava-2">EUIPO: Velký senát posoudí, zda jsou „computer software“ a „SaaS“ dost přesné pojmy (KIRA/QIRA)</a></li>
+      <li><a href="#zprava-3">UPC Haag: Zákaz proti vakcíně Comirnaty až po pravomocnosti a marné lhůtě na licenci (GSK v Pfizer)</a></li>
+      <li><a href="#zprava-4">ÚPV: Úřady EU sjednotily formáty znázornění vzorů včetně 3D a videa, ÚPV je použije od 9. 12. 2027</a></li>
+      <li><a href="#zprava-5">UPC Milán: Danieli porušila patent Primetals, zákaz jen pro Itálii a bez stažení dodaných zařízení</a></li>
+    </ul>
+  </section>
+<script>
+(function () {
+  var MAX = 18, MIN = 11, mq = window.matchMedia("(min-width: 980px)");
+  function set(as, v) { for (var i = 0; i < as.length; i++) as[i].style.fontSize = v; }
+  function vejde(as) {
+    for (var i = 0; i < as.length; i++) {
+      var r = document.createRange();
+      r.selectNodeContents(as[i]);
+      if (r.getBoundingClientRect().width > as[i].clientWidth) return false;
+    }
+    return true;
+  }
+  function fit() {
+    var as = document.querySelectorAll(".summary a");
+    if (!as.length) return;
+    if (!mq.matches) { set(as, ""); return; }
+    if (!as[0].clientWidth) return;
+    // Písmo má optickou velikost (šířka písmen se s velikostí mění nelineárně), proto půlení intervalu.
+    set(as, MAX + "px");
+    if (vejde(as)) return;
+    var lo = MIN, hi = MAX;
+    for (var k = 0; k < 8; k++) {
+      var mid = (lo + hi) / 2;
+      set(as, mid + "px");
+      if (vejde(as)) lo = mid; else hi = mid;
+    }
+    set(as, Math.floor(lo * 10) / 10 + "px");
+  }
+  window.prizpusobTitulky = fit;
+  fit();
+  if (document.fonts) {
+    document.fonts.ready.then(fit);
+    if (document.fonts.load) document.fonts.load('600 18px "Source Serif 4"', "Aa ěščřžýáíéůú „“").then(fit, fit);
+    if (document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", fit);
+  }
+  var t;
+  window.addEventListener("resize", function () { clearTimeout(t); t = setTimeout(fit, 80); });
+})();
+</script>
+
+  <section class="sec s-ochranne-znamky" id="sekce-ochranne-znamky" aria-labelledby="h-ochranne-znamky">
+    <h2 class="sec-h" id="h-ochranne-znamky">Ochranné známky<span class="n">2</span>
+      <a class="all" href="../sekce/ochranne-znamky.html">Celá sekce →</a></h2>
+    <div class="cards">
+    <article class="card s-ochranne-znamky" id="zprava-1">
+      <div class="tags"><a class="pill tm" href="../sekce/ochranne-znamky.html">Ochranné známky</a><a class="pill juris" href="../stitky/eu.html">EU</a></div>
+      <h3>GA SDEU: Po brexitu nelze neplatnost opřít o zvýšenou rozlišovací způsobilost získanou v UK (Shopify)</h3>
+      <p class="facts"><span class="org">Soudní dvůr EU, generální advokát Dean Spielmann</span><span>věc C-751/22 P, Shopify v EUIPO (Shoppi)</span><span>stanovisko ze 17. 12. 2026</span></p>
+      <p class="src-line"><a class="src" href="https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260188en.pdf">Zdroj: Soudní dvůr EU, tisková zpráva →</a></p>
+      <p>Společnost Shopify Inc. podala v roce 2019 u EUIPO návrh na prohlášení neplatnosti obrazové ochranné známky EU <i>Shoppi</i> pro pravděpodobnost záměny se svou starší slovní známkou SHOPIFY. Zrušovací oddělení návrhu vyhovělo, odvolací senát jej však 18. 2. 2021 zamítl. Tribunál rozhodnutí potvrdil (rozsudek z 12. 10. 2022, T-222/21): důkazy o zvýšené rozlišovací způsobilosti známky SHOPIFY získané užíváním ve Spojeném království už podle něj nebylo možné zohlednit po 31. 12. 2020, kdy skončilo přechodné období podle dohody o vystoupení (čl. 126). Shopify v kasačním opravném prostředku namítala, že rozhodující je jen den podání napadené známky, kdy bylo Spojené království ještě členem EU.</p>
+      <p>Generální advokát navrhuje kasační opravný prostředek zamítnout. Rozlišuje dvě rozhodná data: den podání napadené známky určuje přednost staršího práva a posouzení pravděpodobnosti záměny, kdežto den konečného rozhodnutí EUIPO určuje, zda starší právo s ohledem na uplatňovaný rozsah ochrany ještě může neplatnost odůvodnit. Řešení, které Soudní dvůr přijal pro námitkové řízení v rozsudku EUIPO v Nowhere (C-337/22 P, 5. 2. 2026), má podle něj platit i v řízení o neplatnosti, protože obě řízení mají zabránit tomu, aby v rejstříku zůstala známka v konfliktu se starším právem.</p>
+      <p>Kvůli zásadě teritoriality se po konci přechodného období nelze dovolávat vnímání britské veřejnosti k prokázání zvýšené rozlišovací způsobilosti v EU a samotný případný konflikt známek před tímto datem neplatnost neodůvodňuje. Majitel starší známky tím nepřichází o ochranu, kterou mohl mít vůči jednáním před koncem přechodného období. Zásadu právní jistoty to podle generálního advokáta neporušuje a strany nemusejí v průběhu řízení průběžně aktualizovat důkazy: odvolací senát jen posuzuje, zda lze vnímání britské veřejnosti ještě vzít v úvahu. Stanovisko Soudní dvůr nezavazuje, rozsudek bude vydán později.</p>
+      <div class="why"><b>Praktický dopad:</b><ul><li>u neplatnosti rozhodované EUIPO po 31. 12. 2020 nestačí zvýšená rozlišovací způsobilost z užívání v UK</li><li>vyšší rozlišovací způsobilost a dobré jméno dokládat užíváním na území EU</li><li>sledovat rozsudek SDEU; potvrzení by sjednotilo přístup v námitkách i neplatnosti</li></ul></div>
+      <p class="basis">Vychází z tiskové zprávy Soudního dvora EU č. 188/26 ze 17. 12. 2026. Plné znění stanoviska jsem nečetl (EUR-Lex ani InfoCuria nebyly z této relace dostupné).</p>
+    </article>
+
+    <article class="card s-ochranne-znamky" id="zprava-2">
+      <div class="tags"><a class="pill tm" href="../sekce/ochranne-znamky.html">Ochranné známky</a><a class="pill juris" href="../stitky/eu.html">EU</a></div>
+      <h3>EUIPO: Velký senát posoudí, zda jsou „computer software“ a „SaaS“ dost přesné pojmy (KIRA/QIRA)</h3>
+      <p class="facts"><span class="org">EUIPO, první odvolací senát</span><span>věc R 1989/2025-1, KIRA (obr.) / QIRA – postoupení velkému odvolacímu senátu</span><span>komentář Kluwer Trademark Blog ze 14. 12. 2026; datum mezitímního rozhodnutí komentář neuvádí</span></p>
+      <p class="src-line"><a class="src" href="https://legalblogs.wolterskluwer.com/trademark-blog/a-new-referral-to-the-euipo-grand-board-on-broad-terms-in-classes-9-and-42/">Zdroj: Kluwer Trademark Blog →</a></p>
+      <p>První odvolací senát EUIPO vydal ve věci R 1989/2025-1 (KIRA (obr.) / QIRA) mezitímní rozhodnutí, jímž postoupil velkému odvolacímu senátu dvě otázky zásadního významu. Postupoval podle čl. 165 odst. 3 nařízení 2017/1001 a čl. 37 odst. 1 nařízení v přenesené pravomoci 2018/625, které postoupení umožňují, pokud odvolací senáty k právní otázce, jež může ovlivnit výsledek věci, rozhodují rozdílně.</p>
+      <p>Velký senát má v podstatě posoudit, zda široké pojmy „computer software“ (třída 9) a „Software as a Service (SaaS)“ (třída 42) splňují požadavek jasnosti a přesnosti podle čl. 33 odst. 2 nařízení 2017/1001; jak se mají pojmy, které tento požadavek nesplňují, zohlednit při porovnání výrobků a služeb; a pokud jasné a přesné jsou, jak posoudit podobnost „computer software“ s „motorovými vozidly“ ve třídě 12.</p>
+      <p>Podle čl. 37 odst. 6 nařízení 2018/625 mohou sdružení výrobců, poskytovatelů služeb, obchodníků nebo spotřebitelů podat písemná vyjádření do dvou měsíců od zveřejnění rozhodnutí o postoupení v Úředním věstníku EUIPO, podle komentáře do 1. 2. 2027. Strany a skutkové okolnosti sporu komentář neuvádí.</p>
+      <div class="why"><b>Praktický dopad:</b><ul><li>výsledek ovlivní posuzování seznamů výrobků s pojmy „computer software“ a „SaaS“</li><li>u softwarových známek zvážit užší vymezení softwaru podle účelu nebo oboru</li><li>dotčená sdružení mohou podat vyjádření do 1. 2. 2027</li></ul></div>
+      <p class="basis">Vychází z příspěvku Kluwer Trademark Blog (Sara Parrello, Fabio Angelini, 14. 12. 2026). Samotné mezitímní rozhodnutí jsem nečetl (stránky EUIPO nejsou z této relace dostupné).</p>
+    </article>
+    </div>
+  </section>
+
+  <section class="sec s-prumyslove-vzory" id="sekce-prumyslove-vzory" aria-labelledby="h-prumyslove-vzory">
+    <h2 class="sec-h" id="h-prumyslove-vzory">Průmyslové vzory<span class="n">1</span>
+      <a class="all" href="../sekce/prumyslove-vzory.html">Celá sekce →</a></h2>
+    <div class="cards">
+    <article class="card s-prumyslove-vzory" id="zprava-4">
+      <div class="tags"><a class="pill tm" href="../sekce/prumyslove-vzory.html">Průmyslové vzory</a><a class="pill juris" href="../stitky/cr.html">ČR</a><a class="pill juris" href="../stitky/eu.html">EU</a></div>
+      <h3>ÚPV: Úřady EU sjednotily formáty znázornění vzorů včetně 3D a videa, ÚPV je použije od 9. 12. 2027</h3>
+      <p class="facts"><span class="org">Úřad průmyslového vlastnictví a síť EUIPN</span><span>Společné prohlášení ohledně požadavků a prostředků znázornění průmyslových vzorů (čl. 26 odst. 6 směrnice 2024/2823)</span><span>aktualita ÚPV ze 16. 12. 2026</span></p>
+      <p class="src-line"><a class="src" href="https://upv.gov.cz/aktuality/informace/spolecne-prohlaseni-ohledne-pozadavku-a-prostredku-znazorneni-prumyslovych-vzoru-">Zdroj: ÚPV →</a></p>
+      <p>Úřady duševního vlastnictví EU se v rámci konvergenčního programu sítě EUIPN dohodly na společných normách pro znázornění průmyslových vzorů, které předpokládá čl. 26 odst. 6 přepracované směrnice (EU) 2024/2823. Nový unijní balíček rozšiřuje pojem výrobku i na výrobky jen graficky znázorněné nebo tvořené uspořádáním interiéru či exteriéru a připouští, že ke vzhledu může přispívat i animace. Prohlášení doplňuje dosavadní společnou praxi CP6 z roku 2015 ke grafickému vyobrazení, která zůstává použitelná.</p>
+      <p>Každý úřad bude přijímat JPEG pro statické pohledy (800 × 800 až 2 000 × 2 000 px, 300–600 DPI, do 2 MB, nejméně RGB a stupně šedi), OBJ a STL pro dynamické 3D reprodukce a MP4 bez zvuku pro animované reprodukce (kodek H.264, 24–30 snímků/s, 1 200–8 000 kb/s, nejméně 720p, do 20 MB). Na jeden vzor lze podat až 10 statických pohledů nebo jednu dynamickou či animovanou reprodukci a hromadná přihláška může obsahovat až 50 vzorů. Jde o společné minimum, úřady mohou přijímat i jiné formáty a vyšší počty („jeden soubor vyhovující všem“).</p>
+      <p>Prohlášení dále doporučuje používat pokud možno jen jednu formu znázornění, aby se pohledy nerozcházely, upozorňuje, že formáty OBJ a STL nezachycují spolehlivě barvu, strukturu povrchu a materiál, a klade na přihlašovatele odpovědnost za kvalitu videa (osvětlení, ostrost, neutrální pozadí). EUIPO normy uplatňuje od 1. 7. 2026; ÚPV je začne uplatňovat s účinností novely zákona č. 207/2000 Sb., tj. od 9. 12. 2027.</p>
+      <div class="why"><b>Praktický dopad:</b><ul><li>jeden soubor podle společných norem lze podat u všech úřadů v EU</li><li>3D modely OBJ/STL jen tam, kde nejde o barvu, povrch či materiál</li><li>u animovaných vzorů zvážit video MP4 místo série statických pohledů</li><li>u národních přihlášek u ÚPV od 9. 12. 2027</li></ul></div>
+      <p class="basis">Vychází z aktuality ÚPV ze 16. 12. 2026 a z českého znění společného prohlášení (PDF na webu ÚPV).</p>
+    </article>
+    </div>
+  </section>
+
+  <section class="sec s-patenty-a-uzitne-vzory" id="sekce-patenty-a-uzitne-vzory" aria-labelledby="h-patenty-a-uzitne-vzory">
+    <h2 class="sec-h" id="h-patenty-a-uzitne-vzory">Patenty a užitné vzory<span class="n">2</span>
+      <a class="all" href="../sekce/patenty-a-uzitne-vzory.html">Celá sekce →</a></h2>
+    <div class="cards">
+    <article class="card s-patenty-a-uzitne-vzory" id="zprava-3">
+      <div class="tags"><a class="pill tm" href="../sekce/patenty-a-uzitne-vzory.html">Patenty</a><a class="pill juris" href="../stitky/eu-upc.html">EU (UPC)</a></div>
+      <h3>UPC Haag: Zákaz proti vakcíně Comirnaty až po pravomocnosti a marné lhůtě na licenci (GSK v Pfizer)</h3>
+      <p class="facts"><span class="org">UPC, místní oddělení Haag</span><span>GSK v Pfizer a BioNTech; spisovou značku komentář neuvádí</span><span>rozhodnutí z listopadu 2026 (komentář Kluwer Patent Blog z 15. 12. 2026)</span></p>
+      <p class="src-line"><a class="src" href="https://legalblogs.wolterskluwer.com/patent-blog/make-them-wait-a-delayed-injunction-in-gsk-v-pfizer-and-biontech/">Zdroj: Kluwer Patent Blog →</a></p>
+      <p>GSK žalovala skupiny Pfizer a BioNTech (celkem třicet žalovaných z evropských států a USA) pro porušení patentu na lipozomy pro dodání RNA vakcínou Comirnaty proti SARS-CoV-2. Místní oddělení v Haagu přijalo pravomoc vůči všem žalovaným: u žalovaných se sídlem na území UPC je pravomoc založená na bydlišti univerzální a zahrnuje i národní části patentu v dalších státech EPC; u ostatních použilo čl. 8 odst. 1 nařízení Brusel I bis, resp. čl. 6 odst. 1 Luganské úmluvy, kvůli úzké souvislosti s nároky proti „kotevním“ žalovaným odpovědným za výrobu a uvádění vakcíny na trh (s odkazem na rozsudek SDEU Roche, C-539/03).</p>
+      <p>Patent soud shledal platným a porušeným. Hranice rozmezí pKa lipidu „5,0 až 6,8“ nepovažoval za absolutní, protože odborník ví, že předepsaná měřicí metoda je přesná jen asi na 0,2 jednotky. Přiznal částečnou prioritu, kombinaci znaků vybraných z různých nároků dokumentu stavu techniky označil za nepřípustnou „mozaiku“ a obecné znalosti odborníka vymezil přísně. Porušující jednání přičetl skupinám společně jako integrovaným a centrálně řízeným strukturám, aniž by bylo nutné prokazovat konkrétní jednání každého žalovaného.</p>
+      <p>Zákaz vydal pro všechny státy EPC, kde patent platí, kromě Irska a Spojeného království, jak GSK navrhla. Odmítl jej nevydat, přestože GSK šlo hlavně o peněžní náhradu a vlastní vakcínu podle patentu nenabízí; zohlednil však význam vakcíny pro žalované i pro třetí osoby. Na návrh GSK bude zákaz vykonatelný až po pravomocnosti rozhodnutí, a to jen pokud strany do dalších tří měsíců neuzavřou licenci. Soud tak předešel stažení vakcíny z trhu během odvolacího řízení.</p>
+      <div class="why"><b>Praktický dopad:</b><ul><li>přiměřenost lze u UPC řešit odloženou vykonatelností místo odepření zákazu</li><li>pravomoc i vůči žalovaným mimo území UPC přes čl. 8 odst. 1 Brusel I bis</li><li>porušení lze přičíst celé skupině bez rozlišení role každé společnosti</li></ul></div>
+      <p class="basis">Vychází z komentáře Kluwer Patent Blog (Chloe Dickson, Bristows, 15. 12. 2026). Samotné rozhodnutí jsem nečetl.</p>
+    </article>
+
+    <article class="card s-patenty-a-uzitne-vzory" id="zprava-5">
+      <div class="tags"><a class="pill tm" href="../sekce/patenty-a-uzitne-vzory.html">Patenty</a><a class="pill juris" href="../stitky/eu-upc.html">EU (UPC)</a></div>
+      <h3>UPC Milán: Danieli porušila patent Primetals, zákaz jen pro Itálii a bez stažení dodaných zařízení</h3>
+      <p class="facts"><span class="org">UPC, místní oddělení Milán</span><span>UPC_CFI_377/2025, Primetals Technologies v Danieli (EP 2 624 977)</span><span>zpráva JUVE Patent z 15. 12. 2026; datum rozhodnutí zdroj neuvádí</span></p>
+      <p class="src-line"><a class="src" href="https://www.juve-patent.com/cases/primetals-successfully-defends-steel-coiler-patent-against-danieli-at-upc-milan/">Zdroj: JUVE Patent →</a></p>
+      <p>Rakouská společnost Primetals Technologies (skupina Mitsubishi Heavy Industries) žalovala italského výrobce ocelářských zařízení Danieli pro porušení patentu EP 2 624 977 na vodicí zařízení navíječky ocelového pásu, které umožňuje vyjmout hnací válec bez přestavení kyvného ramene. Žalobě předcházelo zajištění důkazů bez slyšení protistrany, které milánské místní oddělení nařídilo v září 2024. Senát (předseda Pierluigi Perrotti) shledal porušení u zařízení dodaného pro Nucor Steel Gallatin v USA a v nabízení řešení na webu Danieli od června 2024; u závodu Hoa Phat ve Vietnamu důkazy (hlavně fotografie z internetu) nestačily.</p>
+      <p>Protinávrh na zrušení patentu pro nedostatek novosti a vynálezecké činnosti soud zamítl a některé kombinace dokumentů stavu techniky uplatněné poprvé v duplice odmítl jako opožděné. Při posouzení potřeby zákazu do budoucna zohlednil, že Danieli odmítla převzít závazek zdržet se porušování a tvrzenou změnu technického řešení nedoložila.</p>
+      <p>Trvalý zákaz soud omezil na Itálii, jak žalobkyně navrhla (v souladu s usnesením odvolacího soudu UPC z 13. 8. 2025, podle něhož může majitel patentu územní rozsah nároků omezit), s pokutou 250 000 EUR za každý porušující výrobek. Stažení, odstranění z obchodních cest a zničení odmítl jako nepřiměřené, protože jde o části složitých průmyslových zařízení již dodaných třetím osobám. Odpovědnost za škodu vyslovil jen co do základu, výši i otázku promlčení podle italského práva ponechal dalšímu řízení a nařídil poskytnutí informací podle čl. 67 Dohody o UPC za dobu od udělení patentu v roce 2015. Odvolání je možné.</p>
+      <div class="why"><b>Praktický dopad:</b><ul><li>majitel patentu může zákaz cíleně omezit na jeden stát</li><li>u dílů složitých zařízení dodaných třetím osobám soud nemusí nařídit stažení ani zničení</li><li>odmítnutí závazku zdržet se jednání podporuje vydání zákazu</li><li>útoky na platnost uplatnit včas, v duplice hrozí odmítnutí</li></ul></div>
+      <p class="basis">Vychází ze zprávy JUVE Patent (Konstanze Richter, 15. 12. 2026). Samotné rozhodnutí jsem nečetl.</p>
+    </article>
+    </div>
+  </section>
+
+  <section class="radar" id="na-radar" aria-labelledby="radar-h">
+    <h2 class="section-title" id="radar-h">Ve zkratce</h2>
+    <ul>
+      <li id="radar-1">
+        <div class="l1"><a class="pill tm" href="../stitky/autorske-pravo.html">Autorské právo</a><a class="pill tm" href="../stitky/umela-inteligence.html">Umělá inteligence</a><a class="pill juris" href="../stitky/italie.html">Itálie</a></div>
+        <a class="rl" href="https://legalblogs.wolterskluwer.com/copyright-blog/genoa-court-denies-copyright-in-an-ai-generated-italian-brainrot-character-the-burden-of-proof-shifts-to-the-prompter/">Tribunale Genova: Postava „Italian Brainrot“ vytvořená v ChatGPT není dílem, tvůrčí přínos promptů nebyl prokázán</a>: Soud zamítl návrh tvůrců virálních AI postav na předběžné opatření proti výrobci sběratelských kartiček.
+        
+        <details class="more"><summary>Celé shrnutí</summary><div class="more-body"><p class="facts"><span class="org">Tribunale di Genova, páté občanskoprávní oddělení</span><span>usnesení č. 3178</span><span>usnesení ze 6. 11. 2026 (komentář Kluwer Copyright Blog ze 16. 12. 2026)</span></p><p class="src-line"><a class="src" href="https://legalblogs.wolterskluwer.com/copyright-blog/genoa-court-denies-copyright-in-an-ai-generated-italian-brainrot-character-the-burden-of-proof-shifts-to-the-prompter/">Zdroj: Kluwer Copyright Blog →</a></p><p>Dva tvůrci postav virálního fenoménu „Italian Brainrot“ a jejich výhradní licenciát žádali předběžné opatření proti italskému výrobci dětských sběratelských předmětů a jeho evropskému licenciátovi, kteří postavy použili na kartičkách, samolepkách a figurkách „Skifidol“. Šlo o první použití čl. 1 italského autorského zákona ve znění zákona č. 132/2025, podle něhož jsou chráněna i díla vytvořená s pomocí AI, jsou-li výsledkem duševní činnosti autora.</p><p>Soud vyšel z judikatury SDEU (Infopaq, Painer, Levola Hengelo, Cofemel) a italského kasačního soudu a dovodil, že u děl vytvořených s AI je třeba tvořivost posuzovat přísněji. Neposuzoval výsledný obrázek, ale zadání: rekonstrukce vzniku hlavní postavy v ChatGPT (šest obecných promptů, asi 15 minut) podle něj neprokázala, že podobu postavy určil autor. Rozhodující byl i nesoulad mezi zadáním „1 lidská noha“ a vybraným obrázkem postavy se dvěma nohama. V souvislosti s usnesením se zmiňuje i pražské rozhodnutí sp. zn. 10 C 13/2023, které ochranu obrázku vytvořeného AI odmítlo.</p><div class="why"><b>Praktický dopad:</b><ul><li>u děl vytvořených s AI dokumentovat konkrétní tvůrčí zadání a výběr</li><li>obecné prompty a export z platformy samy tvůrčí přínos neprokazují</li><li>komerční úspěch postavy z ní nedělá chráněné dílo</li></ul></div><p class="basis">Vychází z komentáře Kluwer Copyright Blog (Giovanni Maria Riccio, 16. 12. 2026). Samotné usnesení jsem nečetl.</p></div></details>
+      </li>
+      <li id="radar-2">
+        <div class="l1"><a class="pill tm" href="../sekce/patenty-a-uzitne-vzory.html">Patenty</a><a class="pill juris" href="../stitky/eu-upc.html">EU (UPC)</a></div>
+        <a class="rl" href="https://www.juve-patent.com/cases/ecovacs-fends-off-papst-licensing-in-upc-dispute-over-smart-vacuum-cleaners/">UPC Mnichov: Papst Licensing neprokázal, že robotické vysavače Ecovacs používají patentovaný způsob (JUVE Patent, 14. 12. 2026)</a>: Místní oddělení zachovalo EP 3 494 446 jen v omezeném rozsahu a žalobu pro porušení zamítlo pro nedostatek důkazů (UPC CFI 491/2025 a další).
+        
+      </li>
+      <li id="radar-3">
+        <div class="l1"><a class="pill tm" href="../sekce/patenty-a-uzitne-vzory.html">Patenty</a><a class="pill juris" href="../stitky/epo.html">EPO</a></div>
+        <a class="rl" href="https://www.juve-patent.com/cases/novo-nordisks-semaglutide-divisional-follows-parent-into-revocation/">EPO: Námitkové oddělení zrušilo patent Novo Nordisk na semaglutid v tabletách (JUVE Patent, 17. 12. 2026)</a>: Žádné ze znění nároků EP 3 542 790 (Rybelsus) nepřísluší právo přednosti, takže se pro posouzení novosti staly relevantní vlastní dřívější publikace Novo Nordisk; proti rozhodnutí se lze odvolat.
+        
+      </li>
+      <li id="radar-4">
+        <div class="l1"><a class="pill tm" href="../stitky/odrudy-rostlin.html">Odrůdy rostlin</a><a class="pill juris" href="../stitky/spojene-kralovstvi.html">Spojené království</a></div>
+        <a class="rl" href="https://ipkitten.blogspot.com/2026/12/uk-eu-sps-agreement-updates-and.html">IPKat, 16. 12. 2026: odrůdová práva Společenství se díky dohodě EU–UK o SPS budou vztahovat i na Spojené království</a>: Platí jen pro přihlášky podané po vstupu dohody v platnost 1. 3. 2028, nařízení (ES) č. 2100/94 se stane součástí britského práva.
+        
+      </li>
+    </ul>
+  </section>
+
+  <footer class="foot">
+    <h2>Zkontrolované zdroje</h2>
+    <ul>
+      <li>IPKat: příspěvky z 12. do 16. 12. 2026 (seznam z kanálu blogu, relevantní příspěvky celé).</li>
+      <li>Soudní dvůr EU, tiskové zprávy č. 179–188/2026: k duševnímu vlastnictví jen stanovisko generálního advokáta ve věci Shopify (č. 188/26).</li>
+      <li>ÚPV, aktuality: společné prohlášení ke znázornění průmyslových vzorů (16. 12. 2026); časopis Duševní vlastnictví č. 4/2026 a provozní oznámení nezařazeny.</li>
+      <li>JUVE Patent: zprávy z 14. do 18. 12. 2026 (národní spory v Mnichově a Paříži nezařazeny).</li>
+      <li>Kluwer Trademark, Patent a Copyright Blog: příspěvky z 14. do 17. 12. 2026.</li>
+    </ul>
+    <h2>Nedostupné zdroje</h2>
+    <ul>
+      <li>EUR-Lex: vyhledávání i plné texty blokuje ochrana proti robotům, jejíž ověřovací server síťová pravidla relace nepovolují. Rozsudky Tribunálu ze 16. 12. 2026 ve věcech ochranných známek (podle vyhledávání např. T-891/25 B-LEMON a T-175/26) proto nebylo možné ověřit z plného znění a nejsou zařazeny.</li>
+      <li>InfoCuria a soudní kalendář na curia.europa.eu: v prohlížeči hlásily dočasnou nedostupnost.</li>
+      <li>EUIPO (euipo.europa.eu) a web UPC: nedostupné.</li>
+      <li>World Trademark Review, Managing IP: za paywallem.</li>
+    </ul>
+    <h2>Zvolený výklad zadání</h2>
+    <p>Vydání pokrývá období od 13. do 19. 12. 2026 (u IPKat od 12. 12., kam nesahaly podklady minulého vydání). Hlavním tématem je stanovisko generálního advokáta ve věci Shopify k užívání známky ve Spojeném království po brexitu.</p>
+    <p>Rozhodnutí UPC v Haagu ve věci GSK v Pfizer a BioNTech je z listopadu 2026; do vydání je zařazeno podle data komentáře (15. 12. 2026), z něhož shrnutí vychází. V seznamu Top rozhodnutí jsou vyřazeny věci z vydání 14. 11. (starší než měsíc) a doplněny Shopify a GSK v Pfizer.</p>
+    <h2>Upozornění</h2>
+    <p>Informativní přehled, nejde o právní službu ani právní radu. Vznikl automatizovaně z veřejně dostupných zdrojů, u části zpráv z komentářů, nikoli z plných textů rozhodnutí, a může obsahovat chyby. Před jakýmkoli použitím ověřte údaje v originálním zdroji.</p>
+    <p><a href="../archiv/">Předchozí vydání</a></p>
+  </footer>
+</main>
+<aside class="side" aria-label="Top rozhodnutí a štítky">
+  <div class="side-inner">
+    <section class="panel klicova">
+      <h2>Top rozhodnutí v uplynulém měsíci</h2>
+      <ol class="kr">
+        <li><a href="../archiv/2026-11-21.html#zprava-1"><span class="kr-o">Tribunál:</span> <span class="kr-n">SOLID 225 a 226 (T-499/25)</span> <span class="kr-p">(zlá víra i po pár dnech užívání označení konkurentem)</span></a></li>
+        <li><a href="../archiv/2026-11-21.html#zprava-2"><span class="kr-o">UPC Milán:</span> <span class="kr-n">Ericsson v AsusTek</span> <span class="kr-p">(námitka FRAND podle čl. 102 SFEU vyloučila zákaz)</span></a></li>
+        <li><a href="../archiv/2026-12-19.html#zprava-1"><span class="kr-o">GA SDEU:</span> <span class="kr-n">Shopify (C-751/22 P)</span> <span class="kr-p">(zvýšená rozlišovací způsobilost z UK po brexitu neplatnost neodůvodní)</span></a></li>
+        <li><a href="../archiv/2026-12-05.html#zprava-1"><span class="kr-o">Tribunál:</span> <span class="kr-n">The Standard (T-877/25)</span> <span class="kr-p">(opakované přihlášení užívané varianty bez zlé víry)</span></a></li>
+        <li><a href="../archiv/2026-12-12.html#zprava-2"><span class="kr-o">Tribunál:</span> <span class="kr-n">PROPOSEPT (T-872/25)</span> <span class="kr-p">(zlá víra vůči dlouholetému uživateli označení)</span></a></li>
+        <li><a href="../archiv/2026-11-28.html#zprava-1"><span class="kr-o">Tribunál:</span> <span class="kr-n">AIZOON (T-849/25)</span> <span class="kr-p">(stylizace slovní známky neruší důkaz užívání)</span></a></li>
+        <li><a href="../archiv/2026-12-12.html#zprava-1"><span class="kr-o">SDEU:</span> <span class="kr-n">Halozyme v ÚPV (C-456/24)</span> <span class="kr-p">(pomocná látka z registrace nemůže být účinnou látkou pro DOO)</span></a></li>
+        <li><a href="../archiv/2026-11-28.html#zprava-2"><span class="kr-o">Tribunál:</span> <span class="kr-n">kombii (T-840/25)</span> <span class="kr-p">(známka bývalých členů kapely bez zlé víry)</span></a></li>
+        <li><a href="../archiv/2026-12-19.html#zprava-3"><span class="kr-o">UPC Haag:</span> <span class="kr-n">GSK v Pfizer a BioNTech</span> <span class="kr-p">(zákaz odložený do pravomocnosti a lhůty na licenci)</span></a></li>
+        <li><a href="../archiv/2026-11-21.html#zprava-4"><span class="kr-o">SDEU:</span> <span class="kr-n">Austro-Mechana (C-579/24)</span> <span class="kr-p">(licence platformy podle čl. 17 DSM kryje i rozmnožování)</span></a></li>
+      </ol>
+    </section>
+    <section class="panel legend">
+      <h2>Používané štítky</h2>
+      <h3 class="lg-h">Oblast</h3>
+      <ul class="lg-list"><li><a class="pill tm" href="../sekce/ochranne-znamky.html">Ochranné známky</a></li><li><a class="pill tm" href="../sekce/patenty-a-uzitne-vzory.html">Patenty</a></li><li><a class="pill tm" href="../stitky/autorske-pravo.html">Autorské právo</a></li><li><a class="pill tm" href="../stitky/umela-inteligence.html">Umělá inteligence</a></li><li><a class="pill tm" href="../sekce/prumyslove-vzory.html">Průmyslové vzory</a></li><li><a class="pill tm" href="../stitky/odrudy-rostlin.html">Odrůdy rostlin</a></li><li><a class="pill tm" href="../stitky/geograficka-oznaceni.html">Geografická označení</a></li></ul>
+      <h3 class="lg-h">Souběh</h3>
+      <ul class="lg-list"><li><a class="pill comp-yes" href="../stitky/soubeh-s-nekalou-soutezi.html">Souběh s nekalou soutěží</a></li><li><a class="pill comp-yes" href="../stitky/soubeh-se-souteznim-pravem.html">Souběh se soutěžním právem</a></li></ul>
+      <h3 class="lg-h">Jurisdikce</h3>
+    </section>
+  </div>
+</aside>
+</div>
+
+<footer class="site-foot">
+  <div class="inner">legal(zavináč)onajman.cz</div>
+</footer>
+<script>
+(function () {
+  var b = document.getElementById("theme-toggle");
+  if (!b) return;
+  var root = document.documentElement, mq = window.matchMedia("(prefers-color-scheme: dark)");
+  function rezim() { return root.getAttribute("data-theme") || (mq.matches ? "dark" : "light"); }
+  function sync() {
+    var d = rezim() === "dark", text = d ? "Světlý režim" : "Tmavý režim";
+    b.setAttribute("data-dark", d ? "true" : "false");
+    b.setAttribute("aria-label", text);
+    b.querySelector(".tt-label").textContent = text;
+  }
+  b.addEventListener("click", function () {
+    var n = rezim() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", n);
+    try { localStorage.setItem("ipnovinky-rezim", n); } catch (e) {}
+    sync();
+  });
+  if (mq.addEventListener) mq.addEventListener("change", sync);
+  sync();
+})();
+</script>
+</body>
+</html>

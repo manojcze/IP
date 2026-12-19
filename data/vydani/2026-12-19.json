@@ -1,0 +1,409 @@
+{
+ "datum": "2026-12-19",
+ "zkusebni": false,
+ "hlavni_temata": [
+  {
+   "zprava": 1
+  },
+  {
+   "zprava": 2
+  },
+  {
+   "zprava": 3
+  },
+  {
+   "zprava": 4
+  },
+  {
+   "zprava": 5
+  }
+ ],
+ "zpravy": [
+  {
+   "id": 1,
+   "sekce": [
+    "ochranne-znamky"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Ochranné známky"
+    ],
+    "jurisdikce": [
+     "EU"
+    ],
+    "soubeh": []
+   },
+   "nadpis": "GA SDEU: Po brexitu nelze neplatnost opřít o zvýšenou rozlišovací způsobilost získanou v UK (Shopify)",
+   "fakta": [
+    "Soudní dvůr EU, generální advokát Dean Spielmann",
+    "věc C-751/22 P, Shopify v EUIPO (Shoppi)",
+    "stanovisko ze 17. 12. 2026"
+   ],
+   "odstavce": [
+    "Společnost Shopify Inc. podala v roce 2019 u EUIPO návrh na prohlášení neplatnosti obrazové ochranné známky EU <i>Shoppi</i> pro pravděpodobnost záměny se svou starší slovní známkou SHOPIFY. Zrušovací oddělení návrhu vyhovělo, odvolací senát jej však 18. 2. 2021 zamítl. Tribunál rozhodnutí potvrdil (rozsudek z 12. 10. 2022, T-222/21): důkazy o zvýšené rozlišovací způsobilosti známky SHOPIFY získané užíváním ve Spojeném království už podle něj nebylo možné zohlednit po 31. 12. 2020, kdy skončilo přechodné období podle dohody o vystoupení (čl. 126). Shopify v kasačním opravném prostředku namítala, že rozhodující je jen den podání napadené známky, kdy bylo Spojené království ještě členem EU.",
+    "Generální advokát navrhuje kasační opravný prostředek zamítnout. Rozlišuje dvě rozhodná data: den podání napadené známky určuje přednost staršího práva a posouzení pravděpodobnosti záměny, kdežto den konečného rozhodnutí EUIPO určuje, zda starší právo s ohledem na uplatňovaný rozsah ochrany ještě může neplatnost odůvodnit. Řešení, které Soudní dvůr přijal pro námitkové řízení v rozsudku EUIPO v Nowhere (C-337/22 P, 5. 2. 2026), má podle něj platit i v řízení o neplatnosti, protože obě řízení mají zabránit tomu, aby v rejstříku zůstala známka v konfliktu se starším právem.",
+    "Kvůli zásadě teritoriality se po konci přechodného období nelze dovolávat vnímání britské veřejnosti k prokázání zvýšené rozlišovací způsobilosti v EU a samotný případný konflikt známek před tímto datem neplatnost neodůvodňuje. Majitel starší známky tím nepřichází o ochranu, kterou mohl mít vůči jednáním před koncem přechodného období. Zásadu právní jistoty to podle generálního advokáta neporušuje a strany nemusejí v průběhu řízení průběžně aktualizovat důkazy: odvolací senát jen posuzuje, zda lze vnímání britské veřejnosti ještě vzít v úvahu. Stanovisko Soudní dvůr nezavazuje, rozsudek bude vydán později."
+   ],
+   "dopad": {
+    "body": [
+     "u neplatnosti rozhodované EUIPO po 31. 12. 2020 nestačí zvýšená rozlišovací způsobilost z užívání v UK",
+     "vyšší rozlišovací způsobilost a dobré jméno dokládat užíváním na území EU",
+     "sledovat rozsudek SDEU; potvrzení by sjednotilo přístup v námitkách i neplatnosti"
+    ]
+   },
+   "podklad": "Vychází z tiskové zprávy Soudního dvora EU č. 188/26 ze 17. 12. 2026. Plné znění stanoviska jsem nečetl (EUR-Lex ani InfoCuria nebyly z této relace dostupné).",
+   "zdroj": {
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260188en.pdf",
+    "nazev": "Soudní dvůr EU, tisková zpráva"
+   }
+  },
+  {
+   "id": 2,
+   "sekce": [
+    "ochranne-znamky"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Ochranné známky"
+    ],
+    "jurisdikce": [
+     "EU"
+    ],
+    "soubeh": []
+   },
+   "nadpis": "EUIPO: Velký senát posoudí, zda jsou „computer software“ a „SaaS“ dost přesné pojmy (KIRA/QIRA)",
+   "fakta": [
+    "EUIPO, první odvolací senát",
+    "věc R 1989/2025-1, KIRA (obr.) / QIRA – postoupení velkému odvolacímu senátu",
+    "komentář Kluwer Trademark Blog ze 14. 12. 2026; datum mezitímního rozhodnutí komentář neuvádí"
+   ],
+   "odstavce": [
+    "První odvolací senát EUIPO vydal ve věci R 1989/2025-1 (KIRA (obr.) / QIRA) mezitímní rozhodnutí, jímž postoupil velkému odvolacímu senátu dvě otázky zásadního významu. Postupoval podle čl. 165 odst. 3 nařízení 2017/1001 a čl. 37 odst. 1 nařízení v přenesené pravomoci 2018/625, které postoupení umožňují, pokud odvolací senáty k právní otázce, jež může ovlivnit výsledek věci, rozhodují rozdílně.",
+    "Velký senát má v podstatě posoudit, zda široké pojmy „computer software“ (třída 9) a „Software as a Service (SaaS)“ (třída 42) splňují požadavek jasnosti a přesnosti podle čl. 33 odst. 2 nařízení 2017/1001; jak se mají pojmy, které tento požadavek nesplňují, zohlednit při porovnání výrobků a služeb; a pokud jasné a přesné jsou, jak posoudit podobnost „computer software“ s „motorovými vozidly“ ve třídě 12.",
+    "Podle čl. 37 odst. 6 nařízení 2018/625 mohou sdružení výrobců, poskytovatelů služeb, obchodníků nebo spotřebitelů podat písemná vyjádření do dvou měsíců od zveřejnění rozhodnutí o postoupení v Úředním věstníku EUIPO, podle komentáře do 1. 2. 2027. Strany a skutkové okolnosti sporu komentář neuvádí."
+   ],
+   "dopad": {
+    "body": [
+     "výsledek ovlivní posuzování seznamů výrobků s pojmy „computer software“ a „SaaS“",
+     "u softwarových známek zvážit užší vymezení softwaru podle účelu nebo oboru",
+     "dotčená sdružení mohou podat vyjádření do 1. 2. 2027"
+    ]
+   },
+   "podklad": "Vychází z příspěvku Kluwer Trademark Blog (Sara Parrello, Fabio Angelini, 14. 12. 2026). Samotné mezitímní rozhodnutí jsem nečetl (stránky EUIPO nejsou z této relace dostupné).",
+   "zdroj": {
+    "url": "https://legalblogs.wolterskluwer.com/trademark-blog/a-new-referral-to-the-euipo-grand-board-on-broad-terms-in-classes-9-and-42/",
+    "nazev": "Kluwer Trademark Blog"
+   }
+  },
+  {
+   "id": 3,
+   "sekce": [
+    "patenty-a-uzitne-vzory"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Patenty"
+    ],
+    "jurisdikce": [
+     "EU (UPC)"
+    ],
+    "soubeh": []
+   },
+   "nadpis": "UPC Haag: Zákaz proti vakcíně Comirnaty až po pravomocnosti a marné lhůtě na licenci (GSK v Pfizer)",
+   "fakta": [
+    "UPC, místní oddělení Haag",
+    "GSK v Pfizer a BioNTech; spisovou značku komentář neuvádí",
+    "rozhodnutí z listopadu 2026 (komentář Kluwer Patent Blog z 15. 12. 2026)"
+   ],
+   "odstavce": [
+    "GSK žalovala skupiny Pfizer a BioNTech (celkem třicet žalovaných z evropských států a USA) pro porušení patentu na lipozomy pro dodání RNA vakcínou Comirnaty proti SARS-CoV-2. Místní oddělení v Haagu přijalo pravomoc vůči všem žalovaným: u žalovaných se sídlem na území UPC je pravomoc založená na bydlišti univerzální a zahrnuje i národní části patentu v dalších státech EPC; u ostatních použilo čl. 8 odst. 1 nařízení Brusel I bis, resp. čl. 6 odst. 1 Luganské úmluvy, kvůli úzké souvislosti s nároky proti „kotevním“ žalovaným odpovědným za výrobu a uvádění vakcíny na trh (s odkazem na rozsudek SDEU Roche, C-539/03).",
+    "Patent soud shledal platným a porušeným. Hranice rozmezí pKa lipidu „5,0 až 6,8“ nepovažoval za absolutní, protože odborník ví, že předepsaná měřicí metoda je přesná jen asi na 0,2 jednotky. Přiznal částečnou prioritu, kombinaci znaků vybraných z různých nároků dokumentu stavu techniky označil za nepřípustnou „mozaiku“ a obecné znalosti odborníka vymezil přísně. Porušující jednání přičetl skupinám společně jako integrovaným a centrálně řízeným strukturám, aniž by bylo nutné prokazovat konkrétní jednání každého žalovaného.",
+    "Zákaz vydal pro všechny státy EPC, kde patent platí, kromě Irska a Spojeného království, jak GSK navrhla. Odmítl jej nevydat, přestože GSK šlo hlavně o peněžní náhradu a vlastní vakcínu podle patentu nenabízí; zohlednil však význam vakcíny pro žalované i pro třetí osoby. Na návrh GSK bude zákaz vykonatelný až po pravomocnosti rozhodnutí, a to jen pokud strany do dalších tří měsíců neuzavřou licenci. Soud tak předešel stažení vakcíny z trhu během odvolacího řízení."
+   ],
+   "dopad": {
+    "body": [
+     "přiměřenost lze u UPC řešit odloženou vykonatelností místo odepření zákazu",
+     "pravomoc i vůči žalovaným mimo území UPC přes čl. 8 odst. 1 Brusel I bis",
+     "porušení lze přičíst celé skupině bez rozlišení role každé společnosti"
+    ]
+   },
+   "podklad": "Vychází z komentáře Kluwer Patent Blog (Chloe Dickson, Bristows, 15. 12. 2026). Samotné rozhodnutí jsem nečetl.",
+   "zdroj": {
+    "url": "https://legalblogs.wolterskluwer.com/patent-blog/make-them-wait-a-delayed-injunction-in-gsk-v-pfizer-and-biontech/",
+    "nazev": "Kluwer Patent Blog"
+   }
+  },
+  {
+   "id": 4,
+   "sekce": [
+    "prumyslove-vzory"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Průmyslové vzory"
+    ],
+    "jurisdikce": [
+     "ČR",
+     "EU"
+    ],
+    "soubeh": []
+   },
+   "nadpis": "ÚPV: Úřady EU sjednotily formáty znázornění vzorů včetně 3D a videa, ÚPV je použije od 9. 12. 2027",
+   "fakta": [
+    "Úřad průmyslového vlastnictví a síť EUIPN",
+    "Společné prohlášení ohledně požadavků a prostředků znázornění průmyslových vzorů (čl. 26 odst. 6 směrnice 2024/2823)",
+    "aktualita ÚPV ze 16. 12. 2026"
+   ],
+   "odstavce": [
+    "Úřady duševního vlastnictví EU se v rámci konvergenčního programu sítě EUIPN dohodly na společných normách pro znázornění průmyslových vzorů, které předpokládá čl. 26 odst. 6 přepracované směrnice (EU) 2024/2823. Nový unijní balíček rozšiřuje pojem výrobku i na výrobky jen graficky znázorněné nebo tvořené uspořádáním interiéru či exteriéru a připouští, že ke vzhledu může přispívat i animace. Prohlášení doplňuje dosavadní společnou praxi CP6 z roku 2015 ke grafickému vyobrazení, která zůstává použitelná.",
+    "Každý úřad bude přijímat JPEG pro statické pohledy (800 × 800 až 2 000 × 2 000 px, 300–600 DPI, do 2 MB, nejméně RGB a stupně šedi), OBJ a STL pro dynamické 3D reprodukce a MP4 bez zvuku pro animované reprodukce (kodek H.264, 24–30 snímků/s, 1 200–8 000 kb/s, nejméně 720p, do 20 MB). Na jeden vzor lze podat až 10 statických pohledů nebo jednu dynamickou či animovanou reprodukci a hromadná přihláška může obsahovat až 50 vzorů. Jde o společné minimum, úřady mohou přijímat i jiné formáty a vyšší počty („jeden soubor vyhovující všem“).",
+    "Prohlášení dále doporučuje používat pokud možno jen jednu formu znázornění, aby se pohledy nerozcházely, upozorňuje, že formáty OBJ a STL nezachycují spolehlivě barvu, strukturu povrchu a materiál, a klade na přihlašovatele odpovědnost za kvalitu videa (osvětlení, ostrost, neutrální pozadí). EUIPO normy uplatňuje od 1. 7. 2026; ÚPV je začne uplatňovat s účinností novely zákona č. 207/2000 Sb., tj. od 9. 12. 2027."
+   ],
+   "dopad": {
+    "body": [
+     "jeden soubor podle společných norem lze podat u všech úřadů v EU",
+     "3D modely OBJ/STL jen tam, kde nejde o barvu, povrch či materiál",
+     "u animovaných vzorů zvážit video MP4 místo série statických pohledů",
+     "u národních přihlášek u ÚPV od 9. 12. 2027"
+    ]
+   },
+   "podklad": "Vychází z aktuality ÚPV ze 16. 12. 2026 a z českého znění společného prohlášení (PDF na webu ÚPV).",
+   "zdroj": {
+    "url": "https://upv.gov.cz/aktuality/informace/spolecne-prohlaseni-ohledne-pozadavku-a-prostredku-znazorneni-prumyslovych-vzoru-",
+    "nazev": "ÚPV"
+   }
+  },
+  {
+   "id": 5,
+   "sekce": [
+    "patenty-a-uzitne-vzory"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Patenty"
+    ],
+    "jurisdikce": [
+     "EU (UPC)"
+    ],
+    "soubeh": []
+   },
+   "nadpis": "UPC Milán: Danieli porušila patent Primetals, zákaz jen pro Itálii a bez stažení dodaných zařízení",
+   "fakta": [
+    "UPC, místní oddělení Milán",
+    "UPC_CFI_377/2025, Primetals Technologies v Danieli (EP 2 624 977)",
+    "zpráva JUVE Patent z 15. 12. 2026; datum rozhodnutí zdroj neuvádí"
+   ],
+   "odstavce": [
+    "Rakouská společnost Primetals Technologies (skupina Mitsubishi Heavy Industries) žalovala italského výrobce ocelářských zařízení Danieli pro porušení patentu EP 2 624 977 na vodicí zařízení navíječky ocelového pásu, které umožňuje vyjmout hnací válec bez přestavení kyvného ramene. Žalobě předcházelo zajištění důkazů bez slyšení protistrany, které milánské místní oddělení nařídilo v září 2024. Senát (předseda Pierluigi Perrotti) shledal porušení u zařízení dodaného pro Nucor Steel Gallatin v USA a v nabízení řešení na webu Danieli od června 2024; u závodu Hoa Phat ve Vietnamu důkazy (hlavně fotografie z internetu) nestačily.",
+    "Protinávrh na zrušení patentu pro nedostatek novosti a vynálezecké činnosti soud zamítl a některé kombinace dokumentů stavu techniky uplatněné poprvé v duplice odmítl jako opožděné. Při posouzení potřeby zákazu do budoucna zohlednil, že Danieli odmítla převzít závazek zdržet se porušování a tvrzenou změnu technického řešení nedoložila.",
+    "Trvalý zákaz soud omezil na Itálii, jak žalobkyně navrhla (v souladu s usnesením odvolacího soudu UPC z 13. 8. 2025, podle něhož může majitel patentu územní rozsah nároků omezit), s pokutou 250 000 EUR za každý porušující výrobek. Stažení, odstranění z obchodních cest a zničení odmítl jako nepřiměřené, protože jde o části složitých průmyslových zařízení již dodaných třetím osobám. Odpovědnost za škodu vyslovil jen co do základu, výši i otázku promlčení podle italského práva ponechal dalšímu řízení a nařídil poskytnutí informací podle čl. 67 Dohody o UPC za dobu od udělení patentu v roce 2015. Odvolání je možné."
+   ],
+   "dopad": {
+    "body": [
+     "majitel patentu může zákaz cíleně omezit na jeden stát",
+     "u dílů složitých zařízení dodaných třetím osobám soud nemusí nařídit stažení ani zničení",
+     "odmítnutí závazku zdržet se jednání podporuje vydání zákazu",
+     "útoky na platnost uplatnit včas, v duplice hrozí odmítnutí"
+    ]
+   },
+   "podklad": "Vychází ze zprávy JUVE Patent (Konstanze Richter, 15. 12. 2026). Samotné rozhodnutí jsem nečetl.",
+   "zdroj": {
+    "url": "https://www.juve-patent.com/cases/primetals-successfully-defends-steel-coiler-patent-against-danieli-at-upc-milan/",
+    "nazev": "JUVE Patent"
+   }
+  }
+ ],
+ "na_radar": [
+  {
+   "sekce": [
+    "ostatni"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Autorské právo",
+     "Umělá inteligence"
+    ],
+    "jurisdikce": [
+     "Itálie"
+    ],
+    "soubeh": []
+   },
+   "odkaz": {
+    "url": "https://legalblogs.wolterskluwer.com/copyright-blog/genoa-court-denies-copyright-in-an-ai-generated-italian-brainrot-character-the-burden-of-proof-shifts-to-the-prompter/",
+    "text": "Tribunale Genova: Postava „Italian Brainrot“ vytvořená v ChatGPT není dílem, tvůrčí přínos promptů nebyl prokázán"
+   },
+   "text": "Soud zamítl návrh tvůrců virálních AI postav na předběžné opatření proti výrobci sběratelských kartiček.",
+   "detail": {
+    "fakta": [
+     "Tribunale di Genova, páté občanskoprávní oddělení",
+     "usnesení č. 3178",
+     "usnesení ze 6. 11. 2026 (komentář Kluwer Copyright Blog ze 16. 12. 2026)"
+    ],
+    "zdroj": {
+     "url": "https://legalblogs.wolterskluwer.com/copyright-blog/genoa-court-denies-copyright-in-an-ai-generated-italian-brainrot-character-the-burden-of-proof-shifts-to-the-prompter/",
+     "nazev": "Kluwer Copyright Blog"
+    },
+    "odstavce": [
+     "Dva tvůrci postav virálního fenoménu „Italian Brainrot“ a jejich výhradní licenciát žádali předběžné opatření proti italskému výrobci dětských sběratelských předmětů a jeho evropskému licenciátovi, kteří postavy použili na kartičkách, samolepkách a figurkách „Skifidol“. Šlo o první použití čl. 1 italského autorského zákona ve znění zákona č. 132/2025, podle něhož jsou chráněna i díla vytvořená s pomocí AI, jsou-li výsledkem duševní činnosti autora.",
+     "Soud vyšel z judikatury SDEU (Infopaq, Painer, Levola Hengelo, Cofemel) a italského kasačního soudu a dovodil, že u děl vytvořených s AI je třeba tvořivost posuzovat přísněji. Neposuzoval výsledný obrázek, ale zadání: rekonstrukce vzniku hlavní postavy v ChatGPT (šest obecných promptů, asi 15 minut) podle něj neprokázala, že podobu postavy určil autor. Rozhodující byl i nesoulad mezi zadáním „1 lidská noha“ a vybraným obrázkem postavy se dvěma nohama. V souvislosti s usnesením se zmiňuje i pražské rozhodnutí sp. zn. 10 C 13/2023, které ochranu obrázku vytvořeného AI odmítlo."
+    ],
+    "dopad": {
+     "body": [
+      "u děl vytvořených s AI dokumentovat konkrétní tvůrčí zadání a výběr",
+      "obecné prompty a export z platformy samy tvůrčí přínos neprokazují",
+      "komerční úspěch postavy z ní nedělá chráněné dílo"
+     ]
+    },
+    "podklad": "Vychází z komentáře Kluwer Copyright Blog (Giovanni Maria Riccio, 16. 12. 2026). Samotné usnesení jsem nečetl."
+   }
+  },
+  {
+   "sekce": [
+    "patenty-a-uzitne-vzory"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Patenty"
+    ],
+    "jurisdikce": [
+     "EU (UPC)"
+    ],
+    "soubeh": []
+   },
+   "odkaz": {
+    "url": "https://www.juve-patent.com/cases/ecovacs-fends-off-papst-licensing-in-upc-dispute-over-smart-vacuum-cleaners/",
+    "text": "UPC Mnichov: Papst Licensing neprokázal, že robotické vysavače Ecovacs používají patentovaný způsob (JUVE Patent, 14. 12. 2026)"
+   },
+   "text": "Místní oddělení zachovalo EP 3 494 446 jen v omezeném rozsahu a žalobu pro porušení zamítlo pro nedostatek důkazů (UPC CFI 491/2025 a další)."
+  },
+  {
+   "sekce": [
+    "patenty-a-uzitne-vzory"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Patenty"
+    ],
+    "jurisdikce": [
+     "EPO"
+    ],
+    "soubeh": []
+   },
+   "odkaz": {
+    "url": "https://www.juve-patent.com/cases/novo-nordisks-semaglutide-divisional-follows-parent-into-revocation/",
+    "text": "EPO: Námitkové oddělení zrušilo patent Novo Nordisk na semaglutid v tabletách (JUVE Patent, 17. 12. 2026)"
+   },
+   "text": "Žádné ze znění nároků EP 3 542 790 (Rybelsus) nepřísluší právo přednosti, takže se pro posouzení novosti staly relevantní vlastní dřívější publikace Novo Nordisk; proti rozhodnutí se lze odvolat."
+  },
+  {
+   "sekce": [
+    "ostatni"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Odrůdy rostlin"
+    ],
+    "jurisdikce": [
+     "Spojené království"
+    ],
+    "soubeh": []
+   },
+   "odkaz": {
+    "url": "https://ipkitten.blogspot.com/2026/12/uk-eu-sps-agreement-updates-and.html",
+    "text": "IPKat, 16. 12. 2026: odrůdová práva Společenství se díky dohodě EU–UK o SPS budou vztahovat i na Spojené království"
+   },
+   "text": "Platí jen pro přihlášky podané po vstupu dohody v platnost 1. 3. 2028, nařízení (ES) č. 2100/94 se stane součástí britského práva."
+  }
+ ],
+ "klicova_rozhodnuti": [
+  {
+   "vydani": "2026-11-21",
+   "zprava": 1,
+   "organ": "Tribunál",
+   "nazev": "SOLID 225 a 226 (T-499/25)",
+   "popis": "zlá víra i po pár dnech užívání označení konkurentem"
+  },
+  {
+   "vydani": "2026-11-21",
+   "zprava": 2,
+   "organ": "UPC Milán",
+   "nazev": "Ericsson v AsusTek",
+   "popis": "námitka FRAND podle čl. 102 SFEU vyloučila zákaz"
+  },
+  {
+   "vydani": "2026-12-19",
+   "zprava": 1,
+   "organ": "GA SDEU",
+   "nazev": "Shopify (C-751/22 P)",
+   "popis": "zvýšená rozlišovací způsobilost z UK po brexitu neplatnost neodůvodní"
+  },
+  {
+   "vydani": "2026-12-05",
+   "zprava": 1,
+   "organ": "Tribunál",
+   "nazev": "The Standard (T-877/25)",
+   "popis": "opakované přihlášení užívané varianty bez zlé víry"
+  },
+  {
+   "vydani": "2026-12-12",
+   "zprava": 2,
+   "organ": "Tribunál",
+   "nazev": "PROPOSEPT (T-872/25)",
+   "popis": "zlá víra vůči dlouholetému uživateli označení"
+  },
+  {
+   "vydani": "2026-11-28",
+   "zprava": 1,
+   "organ": "Tribunál",
+   "nazev": "AIZOON (T-849/25)",
+   "popis": "stylizace slovní známky neruší důkaz užívání"
+  },
+  {
+   "vydani": "2026-12-12",
+   "zprava": 1,
+   "organ": "SDEU",
+   "nazev": "Halozyme v ÚPV (C-456/24)",
+   "popis": "pomocná látka z registrace nemůže být účinnou látkou pro DOO"
+  },
+  {
+   "vydani": "2026-11-28",
+   "zprava": 2,
+   "organ": "Tribunál",
+   "nazev": "kombii (T-840/25)",
+   "popis": "známka bývalých členů kapely bez zlé víry"
+  },
+  {
+   "vydani": "2026-12-19",
+   "zprava": 3,
+   "organ": "UPC Haag",
+   "nazev": "GSK v Pfizer a BioNTech",
+   "popis": "zákaz odložený do pravomocnosti a lhůty na licenci"
+  },
+  {
+   "vydani": "2026-11-21",
+   "zprava": 4,
+   "organ": "SDEU",
+   "nazev": "Austro-Mechana (C-579/24)",
+   "popis": "licence platformy podle čl. 17 DSM kryje i rozmnožování"
+  }
+ ],
+ "paticka": {
+  "zkontrolovane": [
+   "IPKat: příspěvky z 12. do 16. 12. 2026 (seznam z kanálu blogu, relevantní příspěvky celé).",
+   "Soudní dvůr EU, tiskové zprávy č. 179–188/2026: k duševnímu vlastnictví jen stanovisko generálního advokáta ve věci Shopify (č. 188/26).",
+   "ÚPV, aktuality: společné prohlášení ke znázornění průmyslových vzorů (16. 12. 2026); časopis Duševní vlastnictví č. 4/2026 a provozní oznámení nezařazeny.",
+   "JUVE Patent: zprávy z 14. do 18. 12. 2026 (národní spory v Mnichově a Paříži nezařazeny).",
+   "Kluwer Trademark, Patent a Copyright Blog: příspěvky z 14. do 17. 12. 2026."
+  ],
+  "nedostupne": [
+   "EUR-Lex: vyhledávání i plné texty blokuje ochrana proti robotům, jejíž ověřovací server síťová pravidla relace nepovolují. Rozsudky Tribunálu ze 16. 12. 2026 ve věcech ochranných známek (podle vyhledávání např. T-891/25 B-LEMON a T-175/26) proto nebylo možné ověřit z plného znění a nejsou zařazeny.",
+   "InfoCuria a soudní kalendář na curia.europa.eu: v prohlížeči hlásily dočasnou nedostupnost.",
+   "EUIPO (euipo.europa.eu) a web UPC: nedostupné.",
+   "World Trademark Review, Managing IP: za paywallem."
+  ],
+  "vyklad": [
+   "Vydání pokrývá období od 13. do 19. 12. 2026 (u IPKat od 12. 12., kam nesahaly podklady minulého vydání). Hlavním tématem je stanovisko generálního advokáta ve věci Shopify k užívání známky ve Spojeném království po brexitu.",
+   "Rozhodnutí UPC v Haagu ve věci GSK v Pfizer a BioNTech je z listopadu 2026; do vydání je zařazeno podle data komentáře (15. 12. 2026), z něhož shrnutí vychází. V seznamu Top rozhodnutí jsou vyřazeny věci z vydání 14. 11. (starší než měsíc) a doplněny Shopify a GSK v Pfizer."
+  ]
+ }
+}
