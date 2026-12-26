@@ -1,0 +1,390 @@
+{
+ "datum": "2026-12-26",
+ "zkusebni": false,
+ "hlavni_temata": [
+  {
+   "zprava": 1
+  },
+  {
+   "zprava": 2
+  },
+  {
+   "zprava": 3
+  },
+  {
+   "zprava": 4
+  },
+  {
+   "zprava": 5
+  }
+ ],
+ "zpravy": [
+  {
+   "id": 1,
+   "sekce": [
+    "patenty-a-uzitne-vzory"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Patenty"
+    ],
+    "jurisdikce": [
+     "EU (UPC)"
+    ],
+    "soubeh": [
+     "Souběh se soutěžním právem"
+    ]
+   },
+   "nadpis": "UPC Mnichov: Xiaomi porušila SEP společnosti Ueran, zákaz soud přesto odmítl jako nepřiměřený",
+   "fakta": [
+    "UPC, místní oddělení Mnichov",
+    "UPC_CFI_609/2025 a UPC_CFI_1/2026, Ueran Technology v Xiaomi (EP 2 661 133)",
+    "zpráva JUVE Patent z 23. 12. 2026; datum rozhodnutí zdroj neuvádí"
+   ],
+   "odstavce": [
+    "Americká společnost Ueran, která patenty sama nevyužívá (NPE), žalovala Xiaomi pro porušení patentu EP 2 661 133 na mobilní stanici upravenou pro časové sladění v rádiových sítích, který je standardně esenciální pro 4G i 5G. Patent původně patřil Huawei, která jej v srpnu 2023 s dalšími patenty převedla na Ueran smlouvou o koupi patentů; o několik týdnů později, 13. 9. 2023, uzavřela Huawei se Xiaomi globální křížovou licenci, z níž byly patenty převedené na Ueran vyňaty. Senát (předseda Tobias Pichlmaier) porušení shledal, protinávrh na zrušení patentu zamítl a potvrdil mezinárodní pravomoc i vůči mateřské společnosti Xiaomi a dalším společnostem skupiny mimo území UPC: společnosti, které vydávají EU prohlášení o shodě nebo jednají jako zplnomocnění zástupci v EU, mohou za porušení odpovídat jako účastníci.",
+    "Souběh se soutěžním právem: Xiaomi podle soudu neuplatnila řádně námitku FRAND podle rozsudku SDEU Huawei v ZTE (k čl. 102 SFEU), protože po odmítnutí svých protinávrhů včas neposkytla jistotu. Soud přesto s odkazem na čl. 63 Dohody o UPC nevydal zákaz ani nenařídil stažení a zničení výrobků a omezil se na určení porušení, povinnost poskytnout informace a odpovědnost za škodu. Rozhodující byla historie jednání: Huawei bez zjevného důvodu vyňala patenty z křížové licence krátce před jejím uzavřením a převedla je na Ueran, přičemž si podle smlouvy ponechala ekonomický prospěch, takže jednání s NPE s čistě peněžními zájmy muselo začít „od nuly“. Xiaomi naopak uzavřením rozsáhlé licence s Huawei ukázala ochotu licenci přijmout.",
+    "Křížovou licenci Huawei–Xiaomi soud použil jako srovnatelnou licenci (paušální platba její rozbor nevylučuje) a podle metodiky samotné Ueran dovodil, že nabízené sazby byly výrazně nadsazené; nabídky stran se lišily až stonásobně. Soud zdůraznil, že jde o „absolutní výjimku“, z níž nelze vyvozovat obecné závěry, a že Ueran má k dispozici peněžní nároky. Ueran nese 15 % nákladů řízení, Xiaomi 85 %. Odvolání je možné do dvou měsíců."
+   ],
+   "dopad": {
+    "body": [
+     "UPC může zákaz u SEP odepřít i bez úspěšné námitky FRAND podle Huawei v ZTE",
+     "vyčlenění patentů z licence a převod na NPE může hrát proti majiteli",
+     "křížové licence lze použít jako srovnatelné licence pro výpočet FRAND",
+     "vydavatelé EU prohlášení o shodě a zplnomocnění zástupci mohou za porušení odpovídat"
+    ]
+   },
+   "podklad": "Vychází ze zprávy JUVE Patent (Konstanze Richter, 23. 12. 2026). Samotné rozhodnutí jsem nečetl.",
+   "zdroj": {
+    "url": "https://www.juve-patent.com/cases/proportionality-decisive-as-munich-local-division-denies-ueran-injunction-against-xiaomi/",
+    "nazev": "JUVE Patent"
+   }
+  },
+  {
+   "id": 2,
+   "sekce": [
+    "ochranne-znamky"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Ochranné známky"
+    ],
+    "jurisdikce": [
+     "EU"
+    ],
+    "soubeh": []
+   },
+   "nadpis": "Tribunál: I shoda slabých prvků „b“ a citrusu může založit pravděpodobnost záměny (B-LEMON)",
+   "fakta": [
+    "Tribunál EU, osmý senát",
+    "věc T-891/25, Sumol + Compal Marcas v EUIPO – Customdrinks (B-LEMON)",
+    "rozsudek ze 16. 12. 2026"
+   ],
+   "odstavce": [
+    "Společnost Customdrinks přihlásila obrazovou známku EU B-LEMON (písmeno „b“ a slovo „lemon“, v němž písmeno „o“ nahrazuje zelený kruh připomínající plátek citrusu, na žlutém podkladu) pro shandy ve třídě 32. Sumol + Compal Marcas podala námitky na základě portugalské obrazové známky „b!“ a trojrozměrné známky EU ve tvaru lahve se stylizovaným „b!“ a třemi plátky citrusu na etiketě (nealkoholické nápoje, limonády). Námitkové oddělení námitkám vyhovělo, odvolací senát však pravděpodobnost záměny vyloučil, protože shodné písmeno „b“ i odkaz na citrus jsou jen slabě rozlišující.",
+    "Tribunál rozhodnutí zrušil. Písmeno „b“ je sice slabě rozlišující, je však jedním ze spoludominantních prvků přihlašované známky a jediným dominantním prvkem trojrozměrné známky, takže je nelze pominout; navíc není jedinou shodou, protože slovo „lemon“ s plátkem citrusu i tři plátky citrusu na etiketě odkazují na chuť nápoje a zákazník si je snadno zapamatuje. Nápoje se prodávají i v barech a kavárnách, kde si je zákazník objednává ústně a může vyslovit „b“ a zmínit citronovou příchuť. Odvolací senát se soustředil jen na slabost jednotlivých shodných prvků a nezohlednil celkový dopad kombinace vizuální, fonetické a pojmové podobnosti ani vlastní (nanejvýš průměrnou) rozlišovací způsobilost starší známky. Náklady žalobkyně nesou EUIPO a Customdrinks napůl.",
+    "Od rozsudku It’s B (T-283/24) se věc liší tím, že tam pojmové srovnání nebylo možné, kdežto zde jsou známky pojmově podobné. Námitku monopolu na písmeno „b“ Tribunál odmítl: chráněna je kombinace prvků, nikoli každý prvek sám o sobě. Návrh na změnu rozhodnutí (vyhovění námitkám) zamítl, protože odvolací senát se nevyjádřil k totožnosti výrobků, kterou jen předpokládal."
+   ],
+   "dopad": {
+    "body": [
+     "slabé prvky nelze odbýt jednotlivě, rozhoduje dopad jejich kombinace",
+     "u nápojů zohlednit i ústní objednávky v barech a kavárnách",
+     "jednopísmenná známka může bránit zápisu kombinací se shodným písmenem"
+    ]
+   },
+   "podklad": "Vychází z plného znění rozsudku (anglické znění na EUR-Lex; české znění zatím není k dispozici).",
+   "zdroj": {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0891",
+    "nazev": "EUR-Lex"
+   }
+  },
+  {
+   "id": 3,
+   "sekce": [
+    "ochranne-znamky"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Ochranné známky",
+     "Autorské právo"
+    ],
+    "jurisdikce": [
+     "EU"
+    ],
+    "soubeh": []
+   },
+   "nadpis": "Tribunál: Kdo napadá známku starším autorským právem, musí včas doložit národní zákon (Enterosgel)",
+   "fakta": [
+    "Tribunál EU, druhý senát",
+    "věc T-4/26, Kreoma-Pharm v EUIPO – Bioline Pharmaceutical (Enterosgel)",
+    "usnesení z 22. 12. 2026"
+   ],
+   "odstavce": [
+    "Ukrajinská společnost Kreoma-Pharm podala v roce 2022 návrh na prohlášení neplatnosti mezinárodního zápisu obrazové známky Enterosgel s vyznačením EU z roku 2006 (třídy 1, 3 a 5), který dnes patří švýcarské společnosti Bioline Pharmaceutical. Návrh opírala o autorské právo k názvu „Enterosgel“ chráněné v Polsku (čl. 52 odst. 2 písm. c) nařízení č. 40/94, dnes čl. 60 odst. 2 písm. c) nařízení 2017/1001). Zrušovací oddělení i odvolací senát návrh zamítly, protože navrhovatelka nedoložila obsah polského práva ani to, že splňuje podmínky ochrany.",
+    "Tribunál žalobu usnesením zamítl jako zjevně právně neopodstatněnou. Podle čl. 16 odst. 1 písm. c) nařízení v přenesené pravomoci 2018/625 musí navrhovatel jasně identifikovat obsah národního práva předložením publikací příslušných ustanovení nebo judikatury, s překladem do jazyka řízení (čl. 16 odst. 2). Nestačí ocitovat v podání anglický překlad definice díla z čl. 1 polského autorského zákona, útržky rozhodnutí polských soudů a odkaz na neveřejnou databázi; navrhovatel musí konkrétně ukázat, že podmínky ochrany splňuje. Doložení obsahu národního práva je otázkou důvodnosti, nikoli přípustnosti návrhu, takže EUIPO navrhovatele k doplnění vyzývat nemusí.",
+    "Důkazy předložené poprvé v odvolacím řízení nelze přijmout jako „doplňující“, pokud v první instanci chyběly úplně; odvolací senát pak nemá diskreční pravomoc je zohlednit (čl. 95 odst. 2 nařízení 2017/1001 a čl. 27 odst. 4 nařízení 2018/625, obdobně rozsudek EUIPO v Grau Ferrer, C-597/14 P). Nepřípustný byl i nový důkaz předložený až Tribunálu. Tvrzení o vazbách majitele známky na ruské subjekty Tribunál nepovažoval za podložená ani za právně relevantní."
+   ],
+   "dopad": {
+    "body": [
+     "u neplatnosti pro starší národní právo předložit text zákona a judikaturu s překladem hned s návrhem",
+     "přípustnost návrhu neznamená, že je dostatečně doložen",
+     "chybějící důkazy nelze dohnat v odvolání ani u Tribunálu"
+    ]
+   },
+   "podklad": "Vychází z plného znění usnesení (anglické znění na EUR-Lex).",
+   "zdroj": {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026TO0004",
+    "nazev": "EUR-Lex"
+   }
+  },
+  {
+   "id": 4,
+   "sekce": [
+    "ochranne-znamky"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Ochranné známky"
+    ],
+    "jurisdikce": [
+     "EU"
+    ],
+    "soubeh": []
+   },
+   "nadpis": "Tribunál: Dobré jméno neznamená silnou vlastní rozlišovací způsobilost, ABANCA neuspěla proti ABAN",
+   "fakta": [
+    "Tribunál EU, sedmý senát",
+    "věc T-175/26, Abanca Corporación Bancaria v EUIPO – Aban (ABAN)",
+    "rozsudek ze 16. 12. 2026"
+   ],
+   "odstavce": [
+    "Společnost Aban přihlásila slovní známku EU ABAN pro poradenské, investiční a finanční služby a vzdělávání (třídy 35, 36 a 41). Španělská banka Abanca podala námitky na základě slovní známky EU ABANCA podle čl. 8 odst. 1 písm. b) a čl. 8 odst. 5 nařízení 2017/1001. Námitkové oddělení vyhovělo, odvolací senát však pravděpodobnost záměny i újmu dobrému jménu vyloučil: známka ABANCA má dobré jméno mezi španělskými zákazníky bankovních služeb, nikoli však zvlášť silné, a jen nízkou vlastní rozlišovací způsobilost.",
+    "Tribunál žalobu zamítl. Devět let užívání, investice do reklamy v letech 2015 a 2016 i název fotbalového stadionu v A Coruñi odvolací senát zohlednil; obecný argument, že internet umožňuje získat dobré jméno rychle, bez konkrétních důkazů nestačí. Při hodnocení síly dobrého jména lze přihlédnout k nerovnoměrnému zastoupení banky v jednotlivých regionech Španělska. Dobré jméno a rozlišovací způsobilost jsou odlišné pojmy: dobré jméno je získáno užíváním a nemá vliv na vlastní (inherentní) rozlišovací způsobilost, která se posuzuje jen podle znázornění známky.",
+    "K čl. 8 odst. 5 Tribunál zopakoval, že pro ochranu známky s dobrým jménem stačí menší míra podobnosti, která vyvolá spojení (link) mezi známkami; odvolací senát pravděpodobnost záměny pro tento důvod nevyžadoval, jak tvrdila Abanca. Tribunál zároveň potvrdil, že má pravomoc rozhodnutí změnit a námitkám vyhovět, pokud je k tomu důvod."
+   ],
+   "dopad": {
+    "body": [
+     "dobré jméno dokládat konkrétně, včetně územního rozsahu známosti",
+     "slabou vlastní rozlišovací způsobilost dobré jméno nenahradí, může jen posílit získanou",
+     "pro čl. 8 odst. 5 stačí podobnost vyvolávající spojení, ne záměna"
+    ]
+   },
+   "podklad": "Vychází z plného znění rozsudku (anglické znění na EUR-Lex; české znění zatím není k dispozici).",
+   "zdroj": {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026TJ0175",
+    "nazev": "EUR-Lex"
+   }
+  },
+  {
+   "id": 5,
+   "sekce": [
+    "ochranne-znamky"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Ochranné známky"
+    ],
+    "jurisdikce": [
+     "EU"
+    ],
+    "soubeh": []
+   },
+   "nadpis": "Tribunál: Fendi uhájila PRIMA TERRA proti PRIMAVERA, jednoslovnou známku nelze uměle dělit na části",
+   "fakta": [
+    "Tribunál EU, první senát",
+    "věc T-65/26, Primavera Life v EUIPO – Fendi (PRIMA TERRA)",
+    "rozsudek z 18. 11. 2026 (komentář IPKat z 23. 12. 2026)"
+   ],
+   "odstavce": [
+    "Právní předchůdce společnosti Fendi vyznačil v roce 2023 EU v mezinárodním zápisu slovní známky PRIMA TERRA pro parfumerii a kosmetiku ve třídě 3. Německá společnost Primavera Life podala námitky mimo jiné na základě slovní známky EU PRIMAVERA pro shodné výrobky. Námitkové oddělení i pátý odvolací senát (R 638/2025-5) námitky zamítly.",
+    "Tribunál žalobu zamítl. Slovo „primavera“ (v románských jazycích „jaro“) tvoří samostatný pojmový celek a nelze je uměle rozkládat na „prima“ a „vera“, jak navrhovala žalobkyně s tím, že Italové slovo chápou i jako „první období“. Odvolací senát pochybil, když slovo „prima“ považoval pro italskou veřejnost za chvalořečné: jde především o řadovou číslovku („první“), případně „před“. Pro veřejnost, která nerozumí žádnému z výrazů, je pojmové srovnání neutrální, nikoli rozdílné. Tyto chyby však na výsledku nic nezměnily.",
+    "Při běžné rozlišovací způsobilosti starší známky, shodných výrobcích a nanejvýš průměrné vizuální a fonetické podobnosti Tribunál pravděpodobnost záměny vyloučil. Pro veřejnost, která chápe „primavera“ jako jaro, převažuje pojmový rozdíl. Ostatní nebudou v PRIMAVERA vnímat „PRIMA“ jako samostatný prvek, protože slovo neobsahuje spojovník ani jiné oddělení, a shodná písmena zaniknou v odlišném celkovém dojmu (jedno slovo proti dvěma slovům odděleným mezerou). Komentář IPKat rozsudek kritizuje s poukazem na nedokonalou paměť spotřebitele."
+   ],
+   "dopad": {
+    "body": [
+     "jednoslovnou známku nelze v námitkách uměle dělit na části",
+     "jasný význam jedné ze známek může převážit vizuální a fonetickou podobnost",
+     "jednotlivé jazykové skupiny veřejnosti v EU posuzovat zvlášť"
+    ]
+   },
+   "podklad": "Vychází z komentáře IPKat (Muhammed Fatih Beki, 23. 12. 2026) a z plného znění rozsudku (anglické znění na EUR-Lex).",
+   "zdroj": {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026TJ0065",
+    "nazev": "EUR-Lex"
+   }
+  }
+ ],
+ "na_radar": [
+  {
+   "sekce": [
+    "ostatni"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Autorské právo"
+    ],
+    "jurisdikce": [
+     "Itálie"
+    ],
+    "soubeh": []
+   },
+   "odkaz": {
+    "url": "https://ipkitten.blogspot.com/2026/12/italian-court-upholds-agcom-regulation.html",
+    "text": "TAR Lazio: Italská odměna vydavatelům tisku za online užití obstála, Meta s žalobou proti AGCOM neuspěla"
+   },
+   "text": "Regionální správní soud po rozsudku SDEU C-797/23 zamítl žalobu Meta proti nařízení AGCOM o spravedlivé odměně vydavatelů tisku.",
+   "detail": {
+    "fakta": [
+     "Tribunale amministrativo regionale per il Lazio (TAR Lazio)",
+     "rozsudek č. 15868, Meta Platforms Ireland v AGCOM",
+     "rozsudek z 9. 10. 2026 (komentář IPKat z 19. 12. 2026)"
+    ],
+    "zdroj": {
+     "url": "https://ipkitten.blogspot.com/2026/12/italian-court-upholds-agcom-regulation.html",
+     "nazev": "IPKat"
+    },
+    "odstavce": [
+     "Itálie provedla čl. 15 směrnice (EU) 2019/790 v čl. 43-bis autorského zákona, který vydavatelům tisku vedle výlučných práv přiznává právo na spravedlivou odměnu od poskytovatelů služeb informační společnosti za online užití jejich publikací. Poskytovatelé musí jednat, poskytnout údaje potřebné k výpočtu odměny a během jednání neomezovat viditelnost obsahu ve výsledcích vyhledávání; kritéria odměny stanoví regulátor AGCOM, který ji při nedohodě i určí (podle příjmů z reklamy). Meta napadla nařízení AGCOM č. 3/23/CONS z 19. 1. 2023 a TAR Lazio položil předběžné otázky.",
+     "SDEU v rozsudku z 12. 5. 2026 (C-797/23) uznal, že takové právo na odměnu je s čl. 15 směrnice i s čl. 16 a 52 Listiny slučitelné, pokud vydavatelé mohou udělit bezplatnou licenci nebo užití odmítnout, odměna se neplatí bez skutečného užití a je dodržena přiměřenost. TAR Lazio se rozsudkem řídil a žalobu zamítl; hlavní námitku Meta, že čl. 15 dává jen výlučná práva, nikoli nárok na odměnu, odmítl s odkazem na bod 63 rozsudku SDEU, podle něhož mohou vydavatelé svolení podmínit odměnou, kterou považují za přiměřenou."
+    ],
+    "dopad": {
+     "body": [
+      "národní modely odměny vydavatelům tisku obstojí za podmínek z C-797/23",
+      "platformy musí jednat, poskytnout údaje a během jednání neomezovat viditelnost obsahu",
+      "pravomoc regulátora stanovit kritéria a určit odměnu je přípustná, pokud slouží účinnému výkonu práv vydavatelů"
+     ]
+    },
+    "podklad": "Vychází z komentáře IPKat (Maria Cristina Michelini, 19. 12. 2026). Samotný rozsudek jsem nečetl."
+   }
+  },
+  {
+   "sekce": [
+    "prumyslove-vzory"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Průmyslové vzory"
+    ],
+    "jurisdikce": [
+     "EU"
+    ],
+    "soubeh": []
+   },
+   "odkaz": {
+    "url": "https://ipkitten.blogspot.com/2026/12/sunday-surprises_01004795600.html",
+    "text": "IPKat, 20. 12. 2026: EUIPO zveřejnil studii o vlivu estetické inovace a designu na volbu spotřebitelů"
+   },
+   "text": "Studie vychází z průzkumu mezi 5 000 dospělými ve všech 27 členských státech a z ekonomické analýzy a zkoumá i roli práv k průmyslovým vzorům."
+  },
+  {
+   "sekce": [
+    "ostatni"
+   ],
+   "stitky": {
+    "oblasti": [
+     "Autorské právo",
+     "Umělá inteligence"
+    ],
+    "jurisdikce": [
+     "WIPO"
+    ],
+    "soubeh": []
+   },
+   "odkaz": {
+    "url": "https://www.wipo.int/edocs/mdocs/copyright/en/sccr_49/sccr_49_6.pdf",
+    "text": "WIPO, SCCR/49: Výbor WIPO pro autorské právo projednal studii o trénování AI na chráněném obsahu"
+   },
+   "text": "Studie SCCR/49/6 (tým Daniela Gervaise) bez hodnocení srovnává, jak jurisdikce řeší svolení, licence, odměnu a vymáhání při trénování generativní AI."
+  }
+ ],
+ "klicova_rozhodnuti": [
+  {
+   "vydani": "2026-12-19",
+   "zprava": 1,
+   "organ": "GA SDEU",
+   "nazev": "Shopify (C-751/22 P)",
+   "popis": "zvýšená rozlišovací způsobilost z UK po brexitu neplatnost neodůvodní"
+  },
+  {
+   "vydani": "2026-12-26",
+   "zprava": 1,
+   "organ": "UPC Mnichov",
+   "nazev": "Ueran v Xiaomi",
+   "popis": "zákaz u SEP odepřen pro nepřiměřenost"
+  },
+  {
+   "vydani": "2026-12-05",
+   "zprava": 1,
+   "organ": "Tribunál",
+   "nazev": "The Standard (T-877/25)",
+   "popis": "opakované přihlášení užívané varianty bez zlé víry"
+  },
+  {
+   "vydani": "2026-12-12",
+   "zprava": 2,
+   "organ": "Tribunál",
+   "nazev": "PROPOSEPT (T-872/25)",
+   "popis": "zlá víra vůči dlouholetému uživateli označení"
+  },
+  {
+   "vydani": "2026-12-26",
+   "zprava": 2,
+   "organ": "Tribunál",
+   "nazev": "B-LEMON (T-891/25)",
+   "popis": "kombinace slabých prvků může založit záměnu"
+  },
+  {
+   "vydani": "2026-11-28",
+   "zprava": 1,
+   "organ": "Tribunál",
+   "nazev": "AIZOON (T-849/25)",
+   "popis": "stylizace slovní známky neruší důkaz užívání"
+  },
+  {
+   "vydani": "2026-12-12",
+   "zprava": 1,
+   "organ": "SDEU",
+   "nazev": "Halozyme v ÚPV (C-456/24)",
+   "popis": "pomocná látka z registrace nemůže být účinnou látkou pro DOO"
+  },
+  {
+   "vydani": "2026-11-28",
+   "zprava": 2,
+   "organ": "Tribunál",
+   "nazev": "kombii (T-840/25)",
+   "popis": "známka bývalých členů kapely bez zlé víry"
+  },
+  {
+   "vydani": "2026-12-19",
+   "zprava": 3,
+   "organ": "UPC Haag",
+   "nazev": "GSK v Pfizer a BioNTech",
+   "popis": "zákaz odložený do pravomocnosti a lhůty na licenci"
+  },
+  {
+   "vydani": "2026-12-26",
+   "zprava": 3,
+   "organ": "Tribunál",
+   "nazev": "Enterosgel (T-4/26)",
+   "popis": "obsah národního autorského práva nutno doložit včas"
+  }
+ ],
+ "paticka": {
+  "zkontrolovane": [
+   "IPKat: příspěvky ze 17. do 26. 12. 2026, poslední z 23. 12. (seznam z kanálu blogu, relevantní příspěvky celé); hostující příspěvek k Optis v Apple (UKSC) nezařazen, rozhodnutí bylo ve vydání 5. 12. 2026.",
+   "EUR-Lex: judikatura Tribunálu a SDEU ve věcech ochranných známek do 22. 12. 2026 (zařazená rozhodnutí z plného znění v angličtině, české znění zatím chybí).",
+   "Soudní dvůr EU, tiskové zprávy: po č. 188/26 (stanovisko ve věci Shopify) žádné nové.",
+   "ÚPV, aktuality: od 17. 12. 2026 nic nového.",
+   "JUVE Patent: zprávy z 18. do 23. 12. 2026 (přehled roku a francouzský spor Lufthansa nezařazeny).",
+   "Kluwer Trademark, Patent a Copyright Blog: příspěvky z 18. do 23. 12. 2026 (komentáře bez nového rozhodnutí nezařazeny)."
+  ],
+  "nedostupne": [
+   "EUIPO (euipo.europa.eu) a web UPC: nedostupné.",
+   "World Trademark Review, Managing IP: za paywallem."
+  ],
+  "vyklad": [
+   "Vydání pokrývá období od 20. do 26. 12. 2026. Protože EUR-Lex byl minulý týden nedostupný, jsou doplněny i rozsudky Tribunálu ze 16. 12. 2026 (B-LEMON, ABAN), které v minulém vydání chyběly; rozsudek PRIMA TERRA (18. 11. 2026) je zařazen podle data komentáře IPKat (23. 12. 2026).",
+   "Hlavním tématem je rozhodnutí UPC v Mnichově, které u standardně esenciálního patentu odmítlo zákaz pro nepřiměřenost. V seznamu Top rozhodnutí jsou vyřazeny věci z vydání 21. 11. (starší než měsíc) a doplněny Ueran v Xiaomi, B-LEMON a Enterosgel."
+  ]
+ }
+}
